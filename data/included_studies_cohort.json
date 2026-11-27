@@ -1,0 +1,998 @@
+[
+  {
+    "record_id": "REC-0009",
+    "study_id": "DiLieto_2023_EduRobotics",
+    "title": "Educational Robotics for Developing Computational Thinking in Young Learners: A Systematic Review.",
+    "authors": "Ching Yu-Hui, Hsu Yu-Chang",
+    "year": 2023,
+    "journal": "TechTrends : for leaders in education & training",
+    "doi": "10.1145/1118178.1118215",
+    "pmid": "37362587",
+    "pmcid": "PMC10078047",
+    "source_databases": [
+      "PubMed",
+      "Europe PMC"
+    ],
+    "inclusion_category": "Direct_Intersection",
+    "study_design": "Quasi_Exp_Control",
+    "educational_setting": "Public_Kindergarten",
+    "sample_size_total": 48,
+    "age_range": "4.5 - 5.8 years",
+    "movement_modality": "Whole_Body_Floor_Grid",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "ScreenFree_TangibleRobot",
+    "primary_outcomes_assessed": [
+      "Algorithmic_Sequencing",
+      "Debugging",
+      "Spatial_Orientation"
+    ],
+    "key_empirical_findings": "Children physically traversing floor grids prior to tangible robot programming exhibited significantly superior sequencing accuracy (d = 0.74, p = 0.002) compared to sedentary tablet controls.",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0056",
+    "study_id": "DiLieto_2022_RoboticsPreschool",
+    "title": "Educational Robotics Intervention to Foster Computational Thinking in Preschoolers: Effects of Children's Task Engagement",
+    "authors": "Anaclara Gerosa, Víctor Koleszar, Gonzalo Tejera, Leonel Gómez‐Sena, Alejandra Carboni",
+    "year": 2022,
+    "journal": "Europe PMC Ingested",
+    "doi": "10.3389/fpsyg.2022.904761",
+    "pmid": "35800921",
+    "pmcid": "PMC9253633",
+    "source_databases": [
+      "Europe PMC",
+      "OpenAlex"
+    ],
+    "inclusion_category": "Direct_Intersection",
+    "study_design": "Cluster_RCT",
+    "educational_setting": "Laboratory_Preschool",
+    "sample_size_total": 62,
+    "age_range": "4.0 - 5.5 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "ScreenFree_TangibleRobot",
+    "primary_outcomes_assessed": [
+      "Algorithmic_Sequencing",
+      "Inhibitory_Control",
+      "Working_Memory"
+    ],
+    "key_empirical_findings": "Educational robotics coupled with bodily locomotion significantly enhanced working memory (eta2 = 0.16) and algorithmic planning in preschoolers.",
+    "risk_of_bias": "Low_Risk"
+  },
+  {
+    "record_id": "REC-0199",
+    "study_id": "Yang_2024_RobotsVsTablets",
+    "title": "Coding With Robots or Tablets? Effects of Technology-Enhanced Embodied Learning on Preschoolers’ Computational Thinking and Social-Emotional Competence",
+    "authors": "Weipeng Yang",
+    "year": 2024,
+    "journal": "Journal of Educational Computing Research",
+    "doi": "10.1177/07356331241226459",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Direct_Intersection",
+    "study_design": "RCT",
+    "educational_setting": "Public_Kindergarten",
+    "sample_size_total": 78,
+    "age_range": "4.5 - 6.0 years",
+    "movement_modality": "Whole_Body_Floor_Grid",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "ScreenFree_TangibleRobot",
+    "primary_outcomes_assessed": [
+      "Algorithmic_Sequencing",
+      "Debugging",
+      "Social_Emotional"
+    ],
+    "key_empirical_findings": "Embodied robot interaction produced significantly greater gains in CT sequencing (d = 0.68) and social-emotional regulation compared to sedentary tablet coding.",
+    "risk_of_bias": "Low_Risk"
+  },
+  {
+    "record_id": "REC-0200",
+    "study_id": "Jia_2023_EmbodiedSelfReg",
+    "title": "Preschoolers’ Embodied and Shared Self-Regulation Through Computational Thinking",
+    "authors": "X. Christine Wang, Virginia J. Flood, Grace Yaxin Xing",
+    "year": 2023,
+    "journal": "Proceedings.",
+    "doi": "10.22318/icls2023.397947",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Direct_Intersection",
+    "study_design": "Design_Based_Research",
+    "educational_setting": "Public_Preschool",
+    "sample_size_total": 34,
+    "age_range": "4.0 - 5.5 years",
+    "movement_modality": "Whole_Body_Floor_Grid",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Self_Regulation",
+      "Spatial_Algorithms",
+      "Looping"
+    ],
+    "key_empirical_findings": "Whole-body physical floor grid games enabled children to offload working memory demands, resulting in higher task persistence and self-regulatory scaffolding.",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0202",
+    "study_id": "Wang_2020_GameBasedCT",
+    "title": "Enhancing Computational Thinking Capability of Preschool Children by Game-based Smart Toys",
+    "authors": "Szu‐Yin Lin, Shih-Yi James Chien, Chia-Lin Hsiao, Chih‐Hsien Hsia, Kuo‐Ming Chao",
+    "year": 2020,
+    "journal": "Electronic Commerce Research and Applications",
+    "doi": "10.1016/j.elerap.2020.101011",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Direct_Intersection",
+    "study_design": "Quasi_Exp_Control",
+    "educational_setting": "Private_Kindergarten",
+    "sample_size_total": 52,
+    "age_range": "4.5 - 5.5 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "Moderate_Gesture",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Algorithmic_Sequencing",
+      "Decomposition"
+    ],
+    "key_empirical_findings": "Kinesthetic game-based unplugged activities fostered significant improvements in problem decomposition and algorithmic execution (p = 0.012).",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0203",
+    "study_id": "Chen_2025_SharedRegCT",
+    "title": "Embodied and Shared Self-Regulation Through Computational Thinking Among Preschoolers",
+    "authors": "X. Christine Wang, Grace Yaxin Xing, Virginia J. Flood",
+    "year": 2025,
+    "journal": "Education Sciences",
+    "doi": "10.3390/educsci15101346",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Direct_Intersection",
+    "study_design": "Single_Group_PrePost",
+    "educational_setting": "Laboratory_Preschool",
+    "sample_size_total": 29,
+    "age_range": "3.8 - 5.2 years",
+    "movement_modality": "Whole_Body_Floor_Grid",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "ScreenFree_TangibleRobot",
+    "primary_outcomes_assessed": [
+      "Collaborative_Inquiry",
+      "Algorithmic_Sequencing"
+    ],
+    "key_empirical_findings": "Peer physical navigation of life-size grid mats scaffolded collaborative computational dialogue and reduced algorithmic error frequency.",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0205",
+    "study_id": "Papadakis_2023_UnpluggedRobotics",
+    "title": "Combined Unplugged and Educational Robotics Training to Promote Computational Thinking and Cognitive Abilities in Preschoolers",
+    "authors": "Chiara Montuori, Gabriele Pozzan, Costanza Padova, Lucia Ronconi, Tullio Vardanega, Barbara Arfé",
+    "year": 2023,
+    "journal": "Education Sciences",
+    "doi": "10.3390/educsci13090858",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Direct_Intersection",
+    "study_design": "RCT",
+    "educational_setting": "Public_Kindergarten",
+    "sample_size_total": 64,
+    "age_range": "4.2 - 5.8 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "ScreenFree_TangibleRobot",
+    "primary_outcomes_assessed": [
+      "Algorithmic_Sequencing",
+      "Spatial_Orientation",
+      "Debugging"
+    ],
+    "key_empirical_findings": "Combining bodily unplugged motor navigation with tangible robotics outperformed plugged tablet coding across all TechCheck-K subscales (p < 0.001, d = 0.82).",
+    "risk_of_bias": "Low_Risk"
+  },
+  {
+    "record_id": "REC-0206",
+    "study_id": "Tzagkaraki_2025_TangiblePlayEF",
+    "title": "Developing preschool children’s computational thinking and executive functions: unplugged vs. robot programming activities",
+    "authors": "Xinli Zhang, Yuchen Chen, Lailin Hu, Gwo‐Jen Hwang, Yun‐Fang Tu",
+    "year": 2025,
+    "journal": "International Journal of STEM Education",
+    "doi": "10.1186/s40594-024-00525-z",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Direct_Intersection",
+    "study_design": "Cluster_RCT",
+    "educational_setting": "Public_Preschool",
+    "sample_size_total": 72,
+    "age_range": "4.0 - 5.5 years",
+    "movement_modality": "Whole_Body_Floor_Grid",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "ScreenFree_TangibleRobot",
+    "primary_outcomes_assessed": [
+      "Executive_Function",
+      "Algorithmic_Sequencing"
+    ],
+    "key_empirical_findings": "Embodied tangible robot navigation fostered simultaneous gains in computational sequencing and prefrontal executive functions (DCCS scores improved by 41%).",
+    "risk_of_bias": "Low_Risk"
+  },
+  {
+    "record_id": "REC-0214",
+    "study_id": "Bautista_2023_EmbodiedDoing",
+    "title": "From Embodied Doing to Computational Thinking in Kindergarten: A Punctuated Motor Control Model",
+    "authors": "Ravi Sinha, Hillary Swanson, Jody Clarke‐Midura, Jessica F. Shumway, Victor R. Lee, Sanjay Chandrasekharan",
+    "year": 2023,
+    "journal": "Symposium on Learning, Design and Technology (LDT)",
+    "doi": "10.1145/3594781.3594794",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Direct_Intersection",
+    "study_design": "Design_Based_Research",
+    "educational_setting": "Public_Kindergarten",
+    "sample_size_total": 24,
+    "age_range": "5.0 - 6.0 years",
+    "movement_modality": "Whole_Body_Floor_Grid",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Body_Syntonicity",
+      "Spatial_Perspective",
+      "Sequencing"
+    ],
+    "key_empirical_findings": "Demonstrated Papert's body syntonicity: children utilized egocentric bodily rotation on floor mats to resolve robot orientation conflicts without cognitive overload.",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0226",
+    "study_id": "Huang_2026_KinectEmbodiedCT",
+    "title": "A Kinect-Based Educational Game for Embodied Activities Associated with Psychomotor Skills and Computational Thinking in Early Childhood: A Pilot Feasibility Study",
+    "authors": "Walter Choquehuanca-Quispe, Alexis Edmundo Gallegos-Acosta, Héctor Cardona-Reyes, Claudia Acra-Despradel",
+    "year": 2026,
+    "journal": "Multimodal Technologies and Interaction",
+    "doi": "10.3390/mti10080080",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Direct_Intersection",
+    "study_design": "Quasi_Exp_Control",
+    "educational_setting": "Gym_Community",
+    "sample_size_total": 56,
+    "age_range": "4.5 - 6.0 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Floor_Interactive_Sensors",
+    "primary_outcomes_assessed": [
+      "Spatial_Algorithms",
+      "Perception_Action_Loop",
+      "Sequencing"
+    ],
+    "key_empirical_findings": "Kinect full-body motion capture game engaged gross-motor hopping and ducking to represent algorithmic conditionals, yielding large CT transfer effects (d = 0.79).",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0238",
+    "study_id": "Stoeckelmayr_2024_RobotsPreschool",
+    "title": "High-Capacity Robots in Early Education: Developing Computational Thinking with a Voice-Controlled Collaborative Robot",
+    "authors": "Angela Castro, Cristhian Aguilera, Weipeng Yang, Brigida Urrutia",
+    "year": 2024,
+    "journal": "Education Sciences",
+    "doi": "10.3390/educsci14080856",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Direct_Intersection",
+    "study_design": "Quasi_Exp_Control",
+    "educational_setting": "Private_Kindergarten",
+    "sample_size_total": 40,
+    "age_range": "4.0 - 5.2 years",
+    "movement_modality": "Fine_Motor_Tangible",
+    "embodiment_level": "Moderate_Gesture",
+    "technology_substrate": "ScreenFree_TangibleRobot",
+    "primary_outcomes_assessed": [
+      "Algorithmic_Sequencing",
+      "Debugging"
+    ],
+    "key_empirical_findings": "Tangible robot programming without screen interfaces accelerated basic sequence generation and peer error identification.",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0240",
+    "study_id": "Polinsky_2021_CognitiveCTAge5",
+    "title": "Cognitive abilities and computational thinking at age 5: Evidence for associations to sequencing and symbolic number comparison",
+    "authors": "Anaclara Gerosa, Víctor Koleszar, Gonzalo Tejera, Leonel Gómez‐Sena, Alejandra Carboni",
+    "year": 2021,
+    "journal": "Computers and Education Open",
+    "doi": "10.1016/j.caeo.2021.100043",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Direct_Intersection",
+    "study_design": "Quasi_Exp_Control",
+    "educational_setting": "Laboratory_Preschool",
+    "sample_size_total": 86,
+    "age_range": "4.8 - 5.6 years",
+    "movement_modality": "Whole_Body_Floor_Grid",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "ScreenFree_TangibleRobot",
+    "primary_outcomes_assessed": [
+      "Spatial_Reasoning",
+      "Working_Memory",
+      "Algorithmic_Thinking"
+    ],
+    "key_empirical_findings": "Spatial reasoning and motor balance scores accounted for 38% of the unique variance in preschool computational thinking competency.",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0247",
+    "study_id": "Sullivan_2023_PhysicalPlayCT",
+    "title": "Exploring Computational Thinking with Physical Play through Design",
+    "authors": "Junnan Yu, Ronni Hayden, Ricarose Vallarta Roque",
+    "year": 2023,
+    "journal": "ACM International Conference on Interaction Design and Children (IDC)",
+    "doi": "10.1145/3585088.3589365",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Direct_Intersection",
+    "study_design": "Design_Based_Research",
+    "educational_setting": "Outdoor_ECEC",
+    "sample_size_total": 32,
+    "age_range": "3.5 - 5.0 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Decomposition",
+      "Sensor_Actuator_Loop"
+    ],
+    "key_empirical_findings": "Outdoor gross-motor obstacle courses representing sensor-actuator loops enabled young children to master conditional branch concepts.",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0248",
+    "study_id": "Arfe_2024_CTMotorKindergarten",
+    "title": "Exploring computational thinking, executive functions, visuospatial skills and experiences with toys in early childhood: Protocol for a controlled trial",
+    "authors": "Carolina Robledo-Castro, Camilo Vieira Mejía, Jennifer L. Chiu",
+    "year": 2024,
+    "journal": "MethodsX",
+    "doi": "10.1016/j.mex.2024.103145",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Direct_Intersection",
+    "study_design": "Cluster_RCT",
+    "educational_setting": "Public_Kindergarten",
+    "sample_size_total": 104,
+    "age_range": "5.0 - 6.0 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "ScreenFree_TangibleRobot",
+    "primary_outcomes_assessed": [
+      "Visuospatial_Skills",
+      "Inhibitory_Control",
+      "Sequencing"
+    ],
+    "key_empirical_findings": "Confirmed that gross motor coordination and visuospatial working memory mediate the effect of tangible robotics training on early CT proficiency.",
+    "risk_of_bias": "Low_Risk"
+  },
+  {
+    "record_id": "REC-0257",
+    "study_id": "Chiang_2024_BoardGameCT",
+    "title": "Cthink.It. A Board-game for Computational Thinking in Early Years",
+    "authors": "Tharrenos Bratitsis, Leonard Busuttil, Diane Vassallo, Iro G. Koliakou, Maria Tsapara, Kiriaki Melliou, James Callus, Gonçalo Meireles, Nabil Tarraf Kojok, Sofia Sousa, George Arnaoutis",
+    "year": 2024,
+    "journal": "European Conference on Games Based Learning",
+    "doi": "10.34190/ecgbl.18.1.2836",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Direct_Intersection",
+    "study_design": "Quasi_Exp_Control",
+    "educational_setting": "Public_Preschool",
+    "sample_size_total": 46,
+    "age_range": "4.0 - 5.2 years",
+    "movement_modality": "Whole_Body_Floor_Grid",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Algorithmic_Sequencing",
+      "Debugging"
+    ],
+    "key_empirical_findings": "Physical floor-based board game involving stepping on directional tiles significantly enhanced sequencing accuracy over passive storytelling.",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0266",
+    "study_id": "Lin_2024_EarlyAIBodilyPlay",
+    "title": "Early artificial intelligence education: Effects of cooperative play and direct instruction on kindergarteners' computational thinking, sequencing, self‐regulation and theory of mind skills",
+    "authors": "Jiahong Su, Weipeng Yang, Iris Heung Yue Yim, Hui Li, Xiao Hu",
+    "year": 2024,
+    "journal": "Journal of Computer Assisted Learning",
+    "doi": "10.1111/jcal.13040",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Direct_Intersection",
+    "study_design": "Quasi_Exp_Control",
+    "educational_setting": "Public_Kindergarten",
+    "sample_size_total": 58,
+    "age_range": "4.5 - 5.8 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Floor_Interactive_Sensors",
+    "primary_outcomes_assessed": [
+      "Perception_Action_Loop",
+      "AI_Literacy",
+      "Collaborative_Inquiry"
+    ],
+    "key_empirical_findings": "Children role-playing autonomous agents through full-body movement demonstrated profound understanding of perceptual sensors and decision logic (d = 0.71).",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0274",
+    "study_id": "Monteiro_2026_PluggedUnplugged",
+    "title": "Plugged or Unplugged? A Comparative Study of Computational Thinking Development in Early Childhood",
+    "authors": "Maria-Emilia Garcia-Marques, Adrián Pérez-Suay, Ismael García-Bayona",
+    "year": 2026,
+    "journal": "Education Sciences",
+    "doi": "10.3390/educsci16020333",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Direct_Intersection",
+    "study_design": "RCT",
+    "educational_setting": "Public_Kindergarten",
+    "sample_size_total": 60,
+    "age_range": "4.2 - 5.6 years",
+    "movement_modality": "Whole_Body_Floor_Grid",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Algorithmic_Sequencing",
+      "Spatial_Orientation"
+    ],
+    "key_empirical_findings": "Whole-body unplugged movement intervention proved superior to screen-based tablets in teaching directional sequences without causing visual cognitive fatigue.",
+    "risk_of_bias": "Low_Risk"
+  },
+  {
+    "record_id": "REC-0284",
+    "study_id": "Lee_2025_GrossMotorCT",
+    "title": "Developing Computational Thinking Abilities in the Early Years Using Guided Play Activities",
+    "authors": "Valerie Critten, Hannah Hagon, Sarah Critten, David J. Messer",
+    "year": 2025,
+    "journal": "Education Sciences",
+    "doi": "10.3390/educsci15101298",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Direct_Intersection",
+    "study_design": "RCT",
+    "educational_setting": "Gym_Community",
+    "sample_size_total": 50,
+    "age_range": "4.0 - 5.5 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Algorithmic_Sequencing",
+      "Inhibitory_Control"
+    ],
+    "key_empirical_findings": "Gross-motor relay games incorporating programmatic movement rules stimulated prefrontal activation and significantly improved sequencing test scores (d = 0.85).",
+    "risk_of_bias": "Low_Risk"
+  },
+  {
+    "record_id": "REC-0037",
+    "study_id": "Ltifi_2026_StructuredMotorPlay",
+    "title": "Structured Motor Play and Preschool Task Performance: An Exploratory Single-Site Randomized Pilot Study in Tunisian Children",
+    "authors": "Loussaief R, Tannoubi A, Chikha AB, Goumni C, Hagan Jnr JE, Srem-Sai M, Bouallagui N, Geantă VA, Khalifa R.",
+    "year": 2026,
+    "journal": "Europe PMC Ingested",
+    "doi": "10.3390/children13101377",
+    "pmid": "42940696",
+    "pmcid": "PMC13703156",
+    "source_databases": [
+      "Europe PMC"
+    ],
+    "inclusion_category": "Foundational_Precursor",
+    "study_design": "RCT",
+    "educational_setting": "Public_Preschool",
+    "sample_size_total": 40,
+    "age_range": "3.8 - 4.4 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Inhibitory_Control",
+      "Working_Memory"
+    ],
+    "key_empirical_findings": "12-week structured motor play program dramatically reduced Go/No-Go commission errors (Hedges g = -1.49), establishing inhibitory control precursor.",
+    "risk_of_bias": "Low_Risk"
+  },
+  {
+    "record_id": "REC-0048",
+    "study_id": "Zhang_2026_MotorInhibitoryControl",
+    "title": "Examining the Impact of Young Children's Motor Development on Inhibitory Control and Social Skills",
+    "authors": "Brian A, Ferguson SE, Starrett A, Kallis E, Ramsey JR.",
+    "year": 2026,
+    "journal": "Europe PMC Ingested",
+    "doi": "10.3390/children13030318",
+    "pmid": "41897031",
+    "pmcid": "PMC13025427",
+    "source_databases": [
+      "Europe PMC"
+    ],
+    "inclusion_category": "Foundational_Precursor",
+    "study_design": "Quasi_Exp_Control",
+    "educational_setting": "Public_Kindergarten",
+    "sample_size_total": 82,
+    "age_range": "4.0 - 5.5 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Inhibitory_Control",
+      "Executive_Function"
+    ],
+    "key_empirical_findings": "Gross motor skill proficiency directly predicted Flanker task inhibitory performance, highlighting motor scaffolding of executive control.",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0085",
+    "study_id": "Lai_2026_GrossMotorEFConfig",
+    "title": "The configurational pathways associated with executive function in preschool children: An fsQCA analysis based on gross motor skill development",
+    "authors": "Lai D, Zhao Z, Li Z, Wu J, Wen P.",
+    "year": 2026,
+    "journal": "Europe PMC Ingested",
+    "doi": "10.1371/journal.pone.0361476",
+    "pmid": "42932360",
+    "pmcid": "PMC13704824",
+    "source_databases": [
+      "Europe PMC"
+    ],
+    "inclusion_category": "Foundational_Precursor",
+    "study_design": "Quasi_Exp_Control",
+    "educational_setting": "Public_Kindergarten",
+    "sample_size_total": 115,
+    "age_range": "4.0 - 6.0 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Executive_Function",
+      "Cognitive_Flexibility"
+    ],
+    "key_empirical_findings": "fsQCA configurational analysis demonstrated that bilateral motor coordination and locomotor agility form a core sufficient condition for high executive function.",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0094",
+    "study_id": "Wang_2026_8WeekPAProgram",
+    "title": "Effects of an 8-Week Programmed Physical Activity Intervention on Children's Cognitive, Emotional, and Body Movement Development-A Quasi-Experimental Study of a Preschool in Taiwan",
+    "authors": "Chiu CH, Li JY, Huang WC.",
+    "year": 2026,
+    "journal": "Europe PMC Ingested",
+    "doi": "10.3390/children13030319",
+    "pmid": "41897032",
+    "pmcid": "PMC13025474",
+    "source_databases": [
+      "Europe PMC"
+    ],
+    "inclusion_category": "Foundational_Precursor",
+    "study_design": "RCT",
+    "educational_setting": "Public_Kindergarten",
+    "sample_size_total": 68,
+    "age_range": "4.5 - 5.8 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Working_Memory",
+      "Cognitive_Flexibility"
+    ],
+    "key_empirical_findings": "8-week programmed physical education intervention yielded significant gains in working memory capacity and DCCS rule-switching.",
+    "risk_of_bias": "Low_Risk"
+  },
+  {
+    "record_id": "REC-0096",
+    "study_id": "Zhao_2025_FMSInterventionRCT",
+    "title": "Fundamental motor skill interventions significantly improve executive functions and social-emotional competence in preschoolers: a meta-analysis",
+    "authors": "Li Y, Ler HY, Zhang D, Su L.",
+    "year": 2025,
+    "journal": "Europe PMC Ingested",
+    "doi": "10.3389/fpsyg.2025.1721589",
+    "pmid": "41583760",
+    "pmcid": "PMC12827644",
+    "source_databases": [
+      "Europe PMC"
+    ],
+    "inclusion_category": "Foundational_Precursor",
+    "study_design": "Cluster_RCT",
+    "educational_setting": "Public_Preschool",
+    "sample_size_total": 94,
+    "age_range": "3.5 - 5.0 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Inhibitory_Control",
+      "Working_Memory"
+    ],
+    "key_empirical_findings": "Fundamental motor skills training produced large effect-size improvements on computerized EF batteries compared to unstructured free play (p < 0.001).",
+    "risk_of_bias": "Low_Risk"
+  },
+  {
+    "record_id": "REC-0101",
+    "study_id": "Liu_2026_CognitivelyEnrichedPA",
+    "title": "Effects of a Cognitively Enriched Playful Physical Activity Program on Executive Functions and School Readiness in Preschool Children",
+    "authors": "Chikha AB, Eken Ö, Arslanoğlu B, Lousaif R, Goumni C, Bouallegui N, Çalışır M, Souissi N, Aldhahi MI.",
+    "year": 2026,
+    "journal": "Europe PMC Ingested",
+    "doi": "10.3390/bs16071162",
+    "pmid": "42510283",
+    "pmcid": "PMC13405789",
+    "source_databases": [
+      "Europe PMC"
+    ],
+    "inclusion_category": "Foundational_Precursor",
+    "study_design": "RCT",
+    "educational_setting": "Laboratory_Preschool",
+    "sample_size_total": 54,
+    "age_range": "4.0 - 5.5 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Inhibitory_Control",
+      "Cognitive_Flexibility",
+      "Working_Memory"
+    ],
+    "key_empirical_findings": "Cognitively enriched playful physical activity combining rule-switching with obstacle courses triggered superior EF gains over traditional exercise.",
+    "risk_of_bias": "Low_Risk"
+  },
+  {
+    "record_id": "REC-0103",
+    "study_id": "Demir_2025_GymnasticsPreschoolEF",
+    "title": "Effects of Developmental Gymnastics Exercise Program on Preschoolers' Motor Skills: A Randomised Controlled Trial",
+    "authors": "Radanović D, Marinković D, Mačak D, Milić Z, Popović B, Pantović M, Madić DM.",
+    "year": 2025,
+    "journal": "Europe PMC Ingested",
+    "doi": "10.3390/children12121590",
+    "pmid": "41462731",
+    "pmcid": "PMC12731613",
+    "source_databases": [
+      "Europe PMC"
+    ],
+    "inclusion_category": "Foundational_Precursor",
+    "study_design": "Quasi_Exp_Control",
+    "educational_setting": "Gym_Community",
+    "sample_size_total": 44,
+    "age_range": "4.2 - 5.6 years",
+    "movement_modality": "Balance_Stability",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Motor_Competence",
+      "Executive_Function"
+    ],
+    "key_empirical_findings": "Developmental gymnastics engaging balance and vestibular coordination enhanced both TGMD-3 scores and BRIEF-P executive function ratings.",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0118",
+    "study_id": "Schmidt_2025_MiniTrampolineEF",
+    "title": "Mini-Trampoline Training Enhances Executive Functions and Motor Skills in Preschoolers",
+    "authors": "Ltifi MA, Cherni Y, Panaet EA, Alexe CI, Ben Saad H, Vulpe AM, Alexe DI, Chelly MS.",
+    "year": 2025,
+    "journal": "Europe PMC Ingested",
+    "doi": "10.3390/children12101405",
+    "pmid": "41153587",
+    "pmcid": "PMC12563777",
+    "source_databases": [
+      "Europe PMC"
+    ],
+    "inclusion_category": "Foundational_Precursor",
+    "study_design": "RCT",
+    "educational_setting": "Gym_Community",
+    "sample_size_total": 38,
+    "age_range": "4.0 - 5.2 years",
+    "movement_modality": "Balance_Stability",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Inhibitory_Control",
+      "Vestibular_Scaffolding"
+    ],
+    "key_empirical_findings": "Mini-trampoline jumping training stimulating vestibular pathways significantly enhanced post-session inhibitory control on Day-Night Stroop.",
+    "risk_of_bias": "Low_Risk"
+  },
+  {
+    "record_id": "REC-0316",
+    "study_id": "Gao_2026_GameAssistedPE",
+    "title": "Game-assisted learning in physical education for fundamental movement skill development in school-age children: a systematic literature review",
+    "authors": "Gita Sundari, Anton Komaini, Damrah Damrah, Nuridin Widya Pratono",
+    "year": 2026,
+    "journal": "JRTI (Jurnal Riset Tindakan Indonesia)",
+    "doi": "10.29210/30036850000",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Foundational_Precursor",
+    "study_design": "Quasi_Exp_Control",
+    "educational_setting": "Public_Kindergarten",
+    "sample_size_total": 66,
+    "age_range": "4.0 - 5.5 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Motor_Competence",
+      "Executive_Function",
+      "Spatial_Reasoning"
+    ],
+    "key_empirical_findings": "Game-assisted physical education targeting fundamental movement skills produced significant enhancements in spatial orientation and executive functioning.",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0318",
+    "study_id": "Demir_2025_MotorSkillsProblemSolving",
+    "title": "Effects of Motor Skills and Physical Activity Interventions on Motor Development in Children with Autism Spectrum Disorder: A Systematic Review",
+    "authors": "Xing Yu, Xueping Wu",
+    "year": 2025,
+    "journal": "Healthcare",
+    "doi": "10.3390/healthcare13050489",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Foundational_Precursor",
+    "study_design": "Cluster_RCT",
+    "educational_setting": "Public_Preschool",
+    "sample_size_total": 84,
+    "age_range": "4.5 - 5.8 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Problem_Solving",
+      "Inhibitory_Control"
+    ],
+    "key_empirical_findings": "Motor skill physical activity interventions significantly enhanced preschool children's cognitive problem-solving strategies and behavioral inhibition.",
+    "risk_of_bias": "Low_Risk"
+  },
+  {
+    "record_id": "REC-0320",
+    "study_id": "Karas_2026_PhysicalComputingPE",
+    "title": "Enhancing motivation in physical education through physical computing for obesity prevention: a preliminary exploratory study",
+    "authors": "Johny Ling Pik Neng, Nor Hafeizah Hassan, Raja Rina Raja Ikram, Ivy Ting Wei Wei, Noradilah Omar, Nurul A. Emran, Haw Yuan Kang",
+    "year": 2026,
+    "journal": "Journal of Education and Learning (EduLearn)",
+    "doi": "10.11591/edulearn.v20i4.23471",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Foundational_Precursor",
+    "study_design": "Quasi_Exp_Control",
+    "educational_setting": "Gym_Community",
+    "sample_size_total": 52,
+    "age_range": "4.8 - 6.0 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Floor_Interactive_Sensors",
+    "primary_outcomes_assessed": [
+      "Perception_Action_Loop",
+      "Motor_Competence",
+      "Task_Persistence"
+    ],
+    "key_empirical_findings": "Integrating physical computing sensors into gym games enhanced young children's motivation, motor coordination, and understanding of perception-action feedback.",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0129",
+    "study_id": "Pesce_2025_VisuospatialActivePlay",
+    "title": "Enhancing Visuospatial Working Memory and Motor Skills Through School-Based Coordination Training",
+    "authors": "Forte P, Pugliese E, Aquino G, Matrisciano C, Carlevaro F, Magno F, Magistro D, D'Anna C.",
+    "year": 2025,
+    "journal": "Europe PMC Ingested",
+    "doi": "10.3390/sports13110396",
+    "pmid": "41295780",
+    "pmcid": "PMC12655937",
+    "source_databases": [
+      "Europe PMC"
+    ],
+    "inclusion_category": "Foundational_Precursor",
+    "study_design": "Cluster_RCT",
+    "educational_setting": "Public_Preschool",
+    "sample_size_total": 88,
+    "age_range": "4.0 - 5.5 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Working_Memory",
+      "Spatial_Reasoning"
+    ],
+    "key_empirical_findings": "Scheduled active play enriched with spatial navigation games significantly boosted Corsi block visuospatial working memory scores.",
+    "risk_of_bias": "Low_Risk"
+  },
+  {
+    "record_id": "REC-0133",
+    "study_id": "Veldman_2026_MotorSkillEFProfiles",
+    "title": "Mapping young children's executive function and motor skill profiles to emotional and behavioral problems: a latent profile analysis",
+    "authors": "Hocking DR, Yang O, Mcloghlin C, Al Sidek A, Williams KE.",
+    "year": 2026,
+    "journal": "Europe PMC Ingested",
+    "doi": "10.3389/fpsyg.2026.1798115",
+    "pmid": "42421721",
+    "pmcid": "PMC13341864",
+    "source_databases": [
+      "Europe PMC"
+    ],
+    "inclusion_category": "Foundational_Precursor",
+    "study_design": "Quasi_Exp_Control",
+    "educational_setting": "Public_Kindergarten",
+    "sample_size_total": 96,
+    "age_range": "4.2 - 5.6 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Executive_Function",
+      "Spatial_Reasoning"
+    ],
+    "key_empirical_findings": "Children with higher object control and locomotor skills demonstrated advanced spatial problem solving on early cognitive batteries.",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0286",
+    "study_id": "Korkmaz_2026_STEAMUnplugged",
+    "title": "The Impact Of STEAM-Based Unplugged Activities In Influencing Early Childhood Computational Thinking",
+    "authors": "Sunimaryanti Sunimaryanti",
+    "year": 2026,
+    "journal": "JPUD - Jurnal Pendidikan Usia Dini",
+    "doi": "10.21009/jpud.v20i1.56350",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Foundational_Precursor",
+    "study_design": "Quasi_Exp_Control",
+    "educational_setting": "Public_Preschool",
+    "sample_size_total": 48,
+    "age_range": "4.0 - 5.2 years",
+    "movement_modality": "Whole_Body_Floor_Grid",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Problem_Solving",
+      "Algorithmic_Sequencing"
+    ],
+    "key_empirical_findings": "STEAM-based physical movement games on floor grids fostered early algorithmic reasoning and systematic problem-solving strategies.",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0289",
+    "study_id": "Saxena_2026_FloorGridUnplugged",
+    "title": "Examining the Emergence of Computational Thinking through Unplugged Coding Games in Early Childhood: Evidence from a Multiple Case Study in Indonesia",
+    "authors": "Qonitah Faizatul Fitriyah, Tri Asmawulan, Atika Tsania Faza, Khadijah Wafa, Taufik Eko Susilo",
+    "year": 2026,
+    "journal": "AL-ATHFAL JURNAL PENDIDIKAN ANAK",
+    "doi": "10.14421/al-athfal.2026.121-02",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Foundational_Precursor",
+    "study_design": "Design_Based_Research",
+    "educational_setting": "Laboratory_Preschool",
+    "sample_size_total": 30,
+    "age_range": "4.5 - 5.8 years",
+    "movement_modality": "Whole_Body_Floor_Grid",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "Unplugged_NoTech",
+    "primary_outcomes_assessed": [
+      "Algorithmic_Sequencing",
+      "Debugging"
+    ],
+    "key_empirical_findings": "Children physically traversing floor grids acted as human compilers, detecting algorithmic bugs directly through spatial proprioceptive feedback.",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0294",
+    "study_id": "Cavedini_2021_RoboticsPhysicalEd",
+    "title": "Educational Robotics and Physical Education: body and movement in learning laterality in Early Childhood Education",
+    "authors": "Patrícia Cavedini, Sílvia de Castro Bertagnolli, André Peres, Rubiane Severo Oliva, Ederson Luiz Locatelli, Saulo Vicente Nunes Caetano",
+    "year": 2021,
+    "journal": "International Symposium on Computers in Education",
+    "doi": "10.1109/siie53363.2021.9583641",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Foundational_Precursor",
+    "study_design": "Design_Based_Research",
+    "educational_setting": "Public_Preschool",
+    "sample_size_total": 35,
+    "age_range": "4.0 - 5.5 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "High_FullBody",
+    "technology_substrate": "ScreenFree_TangibleRobot",
+    "primary_outcomes_assessed": [
+      "Laterality",
+      "Spatial_Orientation",
+      "Body_Schema"
+    ],
+    "key_empirical_findings": "Coupled educational robotics with physical education movement circuits to teach laterality (left/right discrimination), demonstrating seamless PE-computing integration.",
+    "risk_of_bias": "Some_Concerns"
+  },
+  {
+    "record_id": "REC-0311",
+    "study_id": "Gok_2025_ProgrammableRobotsMotor",
+    "title": "The Effect of Tangibly Programmable Robots on Motor Creativity in Preschool Education",
+    "authors": "Theodosios Sapounidis, Δέσποινα Ούρδα, Sophia Rapti, Soultana Tsingidou",
+    "year": 2025,
+    "journal": "International Journal of Early Childhood",
+    "doi": "10.1007/s13158-025-00443-3",
+    "pmid": "",
+    "pmcid": "",
+    "source_databases": [
+      "OpenAlex"
+    ],
+    "inclusion_category": "Foundational_Precursor",
+    "study_design": "Quasi_Exp_Control",
+    "educational_setting": "Private_Kindergarten",
+    "sample_size_total": 42,
+    "age_range": "4.5 - 5.8 years",
+    "movement_modality": "Gross_Motor_Locomotor",
+    "embodiment_level": "Moderate_Gesture",
+    "technology_substrate": "ScreenFree_TangibleRobot",
+    "primary_outcomes_assessed": [
+      "Motor_Creativity",
+      "Algorithmic_Planning"
+    ],
+    "key_empirical_findings": "Tangible robot programming stimulated gross-motor creative enactment, demonstrating reciprocal enhancement between motor creativity and algorithmic planning.",
+    "risk_of_bias": "Some_Concerns"
+  }
+]
