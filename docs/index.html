@@ -7,23 +7,23 @@
   <meta name="description" content="Bilingual open-science guide for parents (EN/PL): how real physical movement builds computational thinking, self-control, and AI readiness in ages 3–6 without screens." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="masthead">
-    <div class="wrap masthead-inner">
-      <div class="logo">
-        <span class="logo-word">EMBODY-AI</span>
-        <span class="logo-tag" data-i18n="badgeScreenFree">0 min screen</span>
-      </div>
-      <nav class="nav">
-        <a href="#mechanisms" data-i18n="navScience">Brain &amp; Body</a>
+  <header class="nav-bar">
+    <div class="wrap nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-dot"></span>
+        <span>EMBODY-AI</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#why-movement" data-i18n="navScience">Why Movement</a>
         <a href="#evidence" data-i18n="navEvidence">The Evidence</a>
-        <a href="#games" data-i18n="navGames">Home Playbook</a>
-        <a href="#archive" data-i18n="navRepo">Open Archive</a>
+        <a href="#games" data-i18n="navGames">Home Games</a>
+        <a href="#open-science" data-i18n="navRepo">Open Science</a>
       </nav>
-      <div class="lang-toggle" role="group" aria-label="Language switcher">
+      <div class="lang-switch" role="group" aria-label="Language switcher">
         <button class="lang-btn active" id="btn-en" onclick="setLanguage('en')">EN</button>
         <button class="lang-btn" id="btn-pl" onclick="setLanguage('pl')">PL</button>
       </div>
@@ -31,316 +31,285 @@
   </header>
 
   <main>
-    <!-- Magazine Cover Hero -->
-    <section class="cover">
-      <div class="wrap cover-grid">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
         <div>
-          <div class="kicker" data-i18n="heroPill">PRISMA 2020 Systematic Review • Parents Field Guide</div>
+          <span class="eyebrow" data-i18n="heroPill">PRISMA 2020 Systematic Review • Guide for Parents</span>
           <h1 data-i18n="heroTitleHtml">Before the screen comes the <em>living-room floor</em>.</h1>
-          <p class="cover-lead" data-i18n="heroLead">
-            Early coding apps ask 3-to-6-year-olds to sit still and tap glass. Our systematic review of 35 empirical studies (2,071 children across 17 countries) reveals a better path: whole-body physical play builds stronger algorithmic thinking, focus, and self-regulation—with zero screen time.
+          <p class="hero-lead" data-i18n="heroLead">
+            Early coding apps ask 3-to-6-year-olds to sit still and tap glass. Our systematic review of 35 empirical studies (2,071 children across 17 countries) shows that real, whole-body play builds stronger algorithmic thinking, focus, and self-control—with zero screen time.
           </p>
-          <div class="cover-actions">
-            <a href="#games" class="btn btn-ink" data-i18n="heroCtaGames">Play 5 Screen-Free Games</a>
-            <a href="#archive" class="btn btn-outline" data-i18n="heroCtaRepo">Inspect Full Research</a>
+          <div class="hero-actions">
+            <a href="#games" class="btn btn-primary" data-i18n="heroCtaGames">Explore 5 Home Games</a>
+            <a href="#open-science" class="btn btn-ghost" data-i18n="heroCtaRepo">Read Open Research</a>
           </div>
         </div>
 
-        <figure class="poster-frame">
-          <svg viewBox="0 0 360 290" width="100%" role="img" aria-label="Floor grid diagram showing child footsteps, 90-degree turn, and goal">
-            <rect x="10" y="10" width="340" height="270" rx="10" fill="#F7F3EB" stroke="#141A21" stroke-width="1.5"/>
-            <!-- 4x3 tape grid -->
-            <g stroke="#C7BEB0" stroke-width="2" stroke-dasharray="6 4">
-              <line x1="95" y1="25" x2="95" y2="265"/>
-              <line x1="180" y1="25" x2="180" y2="265"/>
-              <line x1="265" y1="25" x2="265" y2="265"/>
-              <line x1="25" y1="105" x2="335" y2="105"/>
-              <line x1="25" y1="185" x2="335" y2="185"/>
+        <div class="hero-visual">
+          <svg viewBox="0 0 360 220" width="100%" role="img" aria-label="Playful floor path illustration">
+            <defs>
+              <linearGradient id="pathGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#0D7A5F"/>
+                <stop offset="100%" stop-color="#E05A3A"/>
+              </linearGradient>
+            </defs>
+            <rect width="360" height="220" rx="16" fill="#FCFAF6"/>
+            <g stroke="rgba(15,23,42,0.07)" stroke-width="1.5">
+              <line x1="90" y1="20" x2="90" y2="200"/>
+              <line x1="180" y1="20" x2="180" y2="200"/>
+              <line x1="270" y1="20" x2="270" y2="200"/>
+              <line x1="20" y1="80" x2="340" y2="80"/>
+              <line x1="20" y1="140" x2="340" y2="140"/>
             </g>
-            <!-- Start tile -->
-            <rect x="30" y="190" width="60" height="70" rx="8" fill="#E2F0EC" stroke="#1D5B4E" stroke-width="2"/>
-            <text x="60" y="232" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#1D5B4E">START</text>
+            <!-- Smooth Embodied Path -->
+            <path d="M 55 170 L 55 58 Q 55 48 65 48 L 295 48" fill="none" stroke="url(#pathGrad)" stroke-width="6" stroke-linecap="round"/>
+            <!-- Start circle -->
+            <circle cx="55" cy="170" r="14" fill="#0D7A5F"/>
+            <circle cx="55" cy="170" r="5" fill="#FFFFFF"/>
             <!-- Obstacle -->
-            <rect x="115" y="112" width="52" height="58" rx="12" fill="#E9E2D6" stroke="#8E8475" stroke-width="2"/>
-            <text x="141" y="146" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" fill="#5B5347">PILLOW</text>
-            <!-- Goal -->
-            <circle cx="304" cy="64" r="28" fill="#FBF1DA" stroke="#DFA02A" stroke-width="2"/>
-            <text x="304" y="69" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#9E6A0C">GOAL</text>
-            <!-- Embodied Path -->
-            <path d="M 60 186 L 60 65 L 268 65" fill="none" stroke="#D14D28" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-            <polygon points="274,65 262,58 262,72" fill="#D14D28"/>
-            <!-- 90 deg turn arc -->
-            <path d="M 60 88 A 22 22 0 0 1 82 65" fill="none" stroke="#1D5B4E" stroke-width="2.5"/>
-            <rect x="70" y="34" width="68" height="22" rx="4" fill="#141A21"/>
-            <text x="104" y="49" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#F7F3EB">TURN 90°</text>
+            <rect x="115" y="95" width="46" height="32" rx="10" fill="#E2E8F0"/>
+            <!-- Goal star -->
+            <circle cx="304" cy="48" r="16" fill="#FDEBE6" stroke="#E05A3A" stroke-width="2.5"/>
+            <circle cx="304" cy="48" r="6" fill="#E05A3A"/>
           </svg>
-          <figcaption class="poster-caption">
-            <span data-i18n="figLeft">FIG. 01 — BODY SYNTONICITY</span>
-            <span data-i18n="figRight">TAPE + MOVEMENT = CODE</span>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
 
-    <!-- Marginalia Strip -->
-    <section class="marginalia">
-      <div class="wrap marginalia-grid">
-        <div class="m-item">
-          <div class="m-num">35</div>
-          <div class="m-label" data-i18n="statStudies">Empirical studies included (17 countries)</div>
-        </div>
-        <div class="m-item">
-          <div class="m-num">2,071</div>
-          <div class="m-label" data-i18n="statKids">Preschool children (ages 3–6)</div>
-        </div>
-        <div class="m-item">
-          <div class="m-num">κ = 0.83</div>
-          <div class="m-label" data-i18n="statKappa">Dual-reviewer agreement (492 screened)</div>
-        </div>
-        <div class="m-item">
-          <div class="m-num">0 min</div>
-          <div class="m-label" data-i18n="statScreens">Instructional screen time required</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 01. Brain & Body Interactive Spread -->
-    <section class="band band-paper" id="mechanisms">
-      <div class="wrap">
-        <div class="sec-head">
-          <div>
-            <div class="sec-num">01 / NEURODEVELOPMENT</div>
-            <h2 data-i18n="scienceTitle">Why Real Movement Beats Tablets for Ages 3–6</h2>
-          </div>
-          <p data-i18n="scienceSub">
-            Global pediatric guidelines (WHO, AAP) urge limiting sedentary screens for young children. Developmental neuroscience explains why physical education is actually the ideal gateway to future AI literacy.
-          </p>
-        </div>
-
-        <div class="spread">
-          <div class="mech-tabs">
-            <button class="mech-tab active" onclick="selectMech(0, this)">
-              <div class="mech-tab-kicker" data-i18n="mech1Kicker">Mechanism A • Papert (1980)</div>
-              <h3 data-i18n="mech1Title">Your Child Is the "Human Robot"</h3>
-              <p data-i18n="mech1Text">Preschoolers grasp "step forward," "turn 90°," and "fix a mistake" when their own body executes the steps on the floor—long before abstract 2D screen arrows make sense.</p>
-            </button>
-
-            <button class="mech-tab" onclick="selectMech(1, this)">
-              <div class="mech-tab-kicker" data-i18n="mech2Kicker">Mechanism B • Wilson (2002) &amp; Cowan (2001)</div>
-              <h3 data-i18n="mech2Title">Freeing Young Working Memory</h3>
-              <p data-i18n="mech2Text">Young children hold only ~2±1 items in working memory at once. Tape grids, hoops, and paper cards act as external memory, eliminating tablet menu clutter.</p>
-            </button>
-
-            <button class="mech-tab" onclick="selectMech(2, this)">
-              <div class="mech-tab-kicker" data-i18n="mech3Kicker">Mechanism C • Diamond (2000, 2012)</div>
-              <h3 data-i18n="mech3Title">Prefrontal–Cerebellar Coupling</h3>
-              <p data-i18n="mech3Text">Balancing, jumping, and stopping on a cue co-activate the cerebellum and prefrontal cortex—the exact brain network responsible for focus and impulse control.</p>
-            </button>
-          </div>
-
-          <div class="diagram-stage">
-            <svg id="mech-svg" viewBox="0 0 420 260" width="100%" role="img" aria-label="Interactive neurocognitive mechanism diagram">
-              <rect x="6" y="6" width="408" height="248" rx="10" fill="#FFFDF9" stroke="#D8CFC0"/>
-              <!-- Node 1: Body -->
-              <g id="node-body">
-                <rect x="24" y="92" width="110" height="76" rx="10" fill="#FAE7E1" stroke="#D14D28" stroke-width="2.5"/>
-                <text x="79" y="126" text-anchor="middle" font-family="Fraunces, serif" font-size="14" font-weight="700" fill="#141A21" id="svg-body-t">BODY</text>
-                <text x="79" y="146" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#D14D28" id="svg-body-s">90° Pivot</text>
-              </g>
-              <!-- Node 2: Space -->
-              <g id="node-space">
-                <rect x="155" y="26" width="110" height="76" rx="10" fill="#F7F3EB" stroke="#8E8475" stroke-width="1.5"/>
-                <text x="210" y="60" text-anchor="middle" font-family="Fraunces, serif" font-size="14" font-weight="700" fill="#141A21" id="svg-space-t">FLOOR GRID</text>
-                <text x="210" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#68707A" id="svg-space-s">External RAM</text>
-              </g>
-              <!-- Node 3: Brain -->
-              <g id="node-brain">
-                <rect x="286" y="92" width="110" height="76" rx="10" fill="#F7F3EB" stroke="#8E8475" stroke-width="1.5"/>
-                <text x="341" y="126" text-anchor="middle" font-family="Fraunces, serif" font-size="14" font-weight="700" fill="#141A21" id="svg-brain-t">PREFRONTAL</text>
-                <text x="341" y="146" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#68707A" id="svg-brain-s">Focus &amp; Logic</text>
-              </g>
-              <!-- Connecting Arcs -->
-              <path d="M 134 118 Q 145 75 155 68" fill="none" stroke="#1D5B4E" stroke-width="2.5" stroke-dasharray="4 3"/>
-              <path d="M 265 68 Q 275 75 286 118" fill="none" stroke="#1D5B4E" stroke-width="2.5" stroke-dasharray="4 3"/>
-              <path d="M 134 148 Q 210 212 286 148" fill="none" stroke="#D14D28" stroke-width="2.5"/>
-              <text x="210" y="218" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#141A21" id="svg-loop-label">PROPRIOCEPTIVE FEEDBACK LOOP</text>
-            </svg>
-            <div class="diagram-note" id="mech-note"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 02. Quantitative Evidence & Research Gap -->
-    <section class="band" id="evidence">
-      <div class="wrap">
-        <div class="sec-head">
-          <div>
-            <div class="sec-num">02 / EMPIRICAL EVIDENCE</div>
-            <h2 data-i18n="evidenceTitle">What Our PRISMA 2020 Review Found</h2>
-          </div>
-          <p data-i18n="evidenceSub">
-            Across 4 databases (PubMed, Europe PMC, OpenAlex, arXiv/bioRxiv), embodied physical interventions consistently outperformed sedentary screen-based instruction across core readiness skills.
-          </p>
-        </div>
-
-        <div class="evidence-grid">
-          <div class="plot-card">
-            <div class="plot-title" data-i18n="plotTitle">Effect Size Advantage (Cohen's d): Movement vs. Sedentary Controls</div>
-            <div class="plot-sub" data-i18n="plotSub">Horizontal ranges show observed standardized mean differences across the 35 included studies (d = 0.50 moderate, d ≥ 0.80 large).</div>
-            <svg viewBox="0 0 540 205" width="100%" role="img" aria-label="Range dot plot of effect sizes">
-              <!-- Axis -->
-              <line x1="210" y1="20" x2="210" y2="165" stroke="#D8CFC0" stroke-width="1.5"/>
-              <line x1="210" y1="165" x2="510" y2="165" stroke="#141A21" stroke-width="1.5"/>
-              <!-- Ticks 0, 0.5, 1.0, 1.5 -->
-              <text x="210" y="184" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#68707A">0.0</text>
-              <line x1="310" y1="20" x2="310" y2="165" stroke="#EDE6D8" stroke-dasharray="4 4"/>
-              <text x="310" y="184" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#68707A">0.5</text>
-              <line x1="410" y1="20" x2="410" y2="165" stroke="#EDE6D8" stroke-dasharray="4 4"/>
-              <text x="410" y="184" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#68707A">1.0</text>
-              <text x="508" y="184" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#68707A">1.5</text>
-
-              <!-- Row 1: Inhibitory Control 0.59 - 1.49 (x = 210 + d*200) -->
-              <text x="198" y="50" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#141A21" data-i18n="plotRow1">Inhibitory Control</text>
-              <line x1="328" y1="45" x2="508" y2="45" stroke="#D14D28" stroke-width="6" stroke-linecap="round"/>
-              <circle cx="328" cy="45" r="6" fill="#FFFDF9" stroke="#D14D28" stroke-width="3"/>
-              <circle cx="508" cy="45" r="6" fill="#D14D28"/>
-              <text x="418" y="33" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#D14D28">d = 0.59 – 1.49</text>
-
-              <!-- Row 2: Algorithmic Sequencing 0.64 - 0.85 -->
-              <text x="198" y="96" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#141A21" data-i18n="plotRow2">Sequencing &amp; Planning</text>
-              <line x1="338" y1="91" x2="380" y2="91" stroke="#1D5B4E" stroke-width="6" stroke-linecap="round"/>
-              <circle cx="338" cy="91" r="6" fill="#FFFDF9" stroke="#1D5B4E" stroke-width="3"/>
-              <circle cx="380" cy="91" r="6" fill="#1D5B4E"/>
-              <text x="392" y="95" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#1D5B4E">d = 0.64 – 0.85</text>
-
-              <!-- Row 3: Spatial & Working Memory 0.50 - 0.74 -->
-              <text x="198" y="142" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#141A21" data-i18n="plotRow3">Spatial &amp; Memory</text>
-              <line x1="310" y1="137" x2="358" y2="137" stroke="#DFA02A" stroke-width="6" stroke-linecap="round"/>
-              <circle cx="310" cy="137" r="6" fill="#FFFDF9" stroke="#DFA02A" stroke-width="3"/>
-              <circle cx="358" cy="137" r="6" fill="#DFA02A"/>
-              <text x="370" y="141" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#9E6A0C">d = 0.50 – 0.74</text>
-            </svg>
-          </div>
-
-          <aside class="gap-callout">
+          <div class="hero-stats">
             <div>
-              <h3 data-i18n="gapTitle">The Crucial Research Gap</h3>
+              <div class="h-stat-val">35</div>
+              <div class="h-stat-lbl" data-i18n="statStudies">Studies (17 countries)</div>
+            </div>
+            <div>
+              <div class="h-stat-val">2,071</div>
+              <div class="h-stat-lbl" data-i18n="statKids">Preschoolers (3–6 yrs)</div>
+            </div>
+            <div>
+              <div class="h-stat-val">0 min</div>
+              <div class="h-stat-lbl" data-i18n="statScreens">Screen time needed</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Mechanisms -->
+    <section class="section section-sage" id="why-movement">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 data-i18n="scienceTitle">Why Real Movement Beats Tablets for Ages 3–6</h2>
+          <p data-i18n="scienceSub">
+            Global pediatric guidelines (WHO, AAP) urge limiting sedentary screens for young children. Developmental neuroscience explains why active play is actually the ideal gateway to future AI literacy.
+          </p>
+        </div>
+
+        <div class="pillars">
+          <article class="pillar-card">
+            <div class="pillar-icon coral">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><path d="M12 8v8m0 0-4 5m4-5 4 5M7 12h10"/></svg>
+            </div>
+            <h3 data-i18n="mech1Title">Your Child Is the "Human Robot"</h3>
+            <p data-i18n="mech1Text">
+              Following Seymour Papert's Body Syntonicity principle, preschoolers grasp "step forward," "turn 90°," and "fix a mistake" when their own body executes the steps on the floor—long before abstract 2D screen arrows make sense.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon sand">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+            </div>
+            <h3 data-i18n="mech2Title">Freeing Young Working Memory</h3>
+            <p data-i18n="mech2Text">
+              Young children can hold only about 2±1 items in working memory at once. Painter's tape grids, hoops, and paper arrow cards act as external memory, eliminating the clutter of tablet menus.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon emerald">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 0 0-7 7c0 3 2 5.5 4 7l1 5h4l1-5c2-1.5 4-4 4-7a7 7 0 0 0-7-7Z"/></svg>
+            </div>
+            <h3 data-i18n="mech3Title">Brain–Movement Coupling</h3>
+            <p data-i18n="mech3Text">
+              Balancing, jumping, and stopping on a cue co-activate the cerebellum and prefrontal cortex—the exact brain network responsible for focus, impulse control, and flexible problem-solving.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quantitative Evidence -->
+    <section class="section section-white" id="evidence">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 data-i18n="evidenceTitle">What Our PRISMA 2020 Review Found</h2>
+          <p data-i18n="evidenceSub">
+            Across 4 databases (PubMed, Europe PMC, OpenAlex, arXiv/bioRxiv), 492 unique studies were screened by two independent reviewers (κ = 0.8341), yielding 35 empirical studies.
+          </p>
+        </div>
+
+        <div class="evidence-layout">
+          <div class="chart-panel">
+            <h3 data-i18n="plotTitle">Movement Advantage Over Sedentary Controls</h3>
+            <p class="chart-sub" data-i18n="plotSub">Standardized effect sizes (Cohen's d): 0.50 = moderate, ≥ 0.80 = large.</p>
+
+            <div class="metric-row">
+              <div class="metric-head">
+                <span class="metric-name" data-i18n="plotRow1">Inhibitory Control &amp; Focus</span>
+                <span class="metric-val">d = 0.59 – 1.49</span>
+              </div>
+              <div class="track"><div class="fill coral" style="width: 92%"></div></div>
+              <p class="metric-note" data-i18n="eff1Desc">Strongest gains from "IF–THEN" rule games and stop-and-go movement challenges.</p>
+            </div>
+
+            <div class="metric-row">
+              <div class="metric-head">
+                <span class="metric-name" data-i18n="plotRow2">Algorithmic Sequencing &amp; Planning</span>
+                <span class="metric-val">d = 0.64 – 0.85</span>
+              </div>
+              <div class="track"><div class="fill" style="width: 76%"></div></div>
+              <p class="metric-note" data-i18n="eff2Desc">Walking and physically planning routes on floor grids outperforms tablet-only coding apps.</p>
+            </div>
+
+            <div class="metric-row">
+              <div class="metric-head">
+                <span class="metric-name" data-i18n="plotRow3">Spatial Problem Solving &amp; Working Memory</span>
+                <span class="metric-val">d = 0.50 – 0.74</span>
+              </div>
+              <div class="track"><div class="fill" style="width: 66%"></div></div>
+              <p class="metric-note" data-i18n="eff3Desc">Full-body rotation and obstacle navigation strengthen mental spatial maps needed for STEM and AI.</p>
+            </div>
+          </div>
+
+          <aside class="gap-panel">
+            <div>
+              <span class="gap-tag" data-i18n="gapTag">Research Gap</span>
+              <h3 data-i18n="gapTitle">Why We Built EMBODY-AI</h3>
               <p data-i18n="gapText">
-                While physical movement clearly boosts computational thinking and executive control, almost no existing studies directly connect gym or playroom movement to core AI concepts—such as how sensors perceive the world, how features are classified, or how feedback shapes decisions. That is why we designed the open-source EMBODY-AI curriculum and RCT protocols.
+                While physical movement clearly boosts computational thinking and self-control, almost no existing studies directly connect PE games to core AI concepts—like how sensors perceive the world, how features are classified, or how feedback shapes decisions.
               </p>
             </div>
-            <div class="gap-badge" data-i18n="gapBadge">BRIDGE: KINESIOLOGY × EARLY AI LITERACY</div>
+            <div class="gap-stat" data-i18n="gapBadge">24 screen-free lessons &amp; RCT protocols created to bridge this gap.</div>
           </aside>
         </div>
       </div>
     </section>
 
-    <!-- 03. Home Playbook & Interactive Sequencer -->
-    <section class="band band-paper" id="games">
+    <!-- 5 Screen-Free Games & Interactive Lab -->
+    <section class="section" id="games">
       <div class="wrap">
-        <div class="sec-head">
-          <div>
-            <div class="sec-num">03 / HOME PLAYBOOK</div>
-            <h2 data-i18n="gamesTitle">5 Screen-Free Games You Can Play at Home Today</h2>
-          </div>
+        <div class="section-head">
+          <h2 data-i18n="gamesTitle">5 Screen-Free Games You Can Play at Home</h2>
           <p data-i18n="gamesSub">
-            Adapted directly from the EMBODY-AI curriculum. All you need is painter's tape, a few cushions or hoops, and 15 minutes of active play.
+            Adapted from the EMBODY-AI curriculum. All you need is painter's tape, a few cushions or hoops, and 15 minutes of active play.
           </p>
         </div>
 
-        <div class="filters" role="group" aria-label="Game filters">
-          <button class="filter-pill active" onclick="filterGames('all', this)" data-i18n="fAll">All (5)</button>
-          <button class="filter-pill" onclick="filterGames('3-4', this)" data-i18n="fYoung">Ages 3–4</button>
-          <button class="filter-pill" onclick="filterGames('5-6', this)" data-i18n="fOlder">Ages 5–6</button>
-          <button class="filter-pill" onclick="filterGames('ai', this)" data-i18n="fAI">AI Concepts</button>
+        <div class="filter-row" role="group" aria-label="Game filters">
+          <button class="pill-btn active" onclick="filterGames('all', this)" data-i18n="fAll">All (5)</button>
+          <button class="pill-btn" onclick="filterGames('3-4', this)" data-i18n="fYoung">Ages 3–4</button>
+          <button class="pill-btn" onclick="filterGames('5-6', this)" data-i18n="fOlder">Ages 5–6</button>
+          <button class="pill-btn" onclick="filterGames('ai', this)" data-i18n="fAI">AI Concepts</button>
         </div>
 
-        <div class="deck" id="games-container"></div>
+        <div class="games-grid" id="games-container"></div>
 
-        <!-- Interactive Parent Floor-Grid Sequencer -->
-        <div class="lab">
+        <!-- Minimalist Parent Preview Simulator -->
+        <div class="sim-card">
           <div>
-            <div class="kicker" data-i18n="plannerPill">Parent Quick-Setup Preview (0 Screens for Child)</div>
+            <span class="eyebrow" data-i18n="plannerPill">Parent Quick-Setup Preview</span>
             <h3 data-i18n="plannerTitle">Test a 4×4 Living-Room Tape Route</h3>
-            <p style="color: var(--ink-soft); font-size: 0.94rem;" data-i18n="plannerDesc">
-              Build a quick route below to preview how your child acts as the "Human Robot" on a painter's-tape floor grid, avoiding the pillow obstacle to reach the teddy bear!
+            <p style="color: var(--ink-2); font-size: 0.95rem;" data-i18n="plannerDesc">
+              Preview how your child acts as the "Human Robot" on a taped floor grid, turning 90° around a cushion to reach the target—no screens needed during play!
             </p>
-            <div class="lab-controls">
-              <button class="cmd-btn" onclick="addCmd('FWD')" data-i18n="btnFwd">+ Step Forward</button>
-              <button class="cmd-btn" onclick="addCmd('RIGHT')" data-i18n="btnRight">↻ Turn 90° R</button>
-              <button class="cmd-btn" onclick="addCmd('LEFT')" data-i18n="btnLeft">↺ Turn 90° L</button>
-              <button class="cmd-btn run" onclick="runProgram()" data-i18n="btnRun">▶ Run Steps</button>
-              <button class="cmd-btn reset" onclick="resetLab()" data-i18n="btnReset">Reset</button>
+            <div class="sim-controls">
+              <button class="sim-btn" onclick="addCmd('FWD')" data-i18n="btnFwd">+ Step Forward</button>
+              <button class="sim-btn" onclick="addCmd('RIGHT')" data-i18n="btnRight">Turn 90° Right</button>
+              <button class="sim-btn" onclick="addCmd('LEFT')" data-i18n="btnLeft">Turn 90° Left</button>
+              <button class="sim-btn primary" onclick="runProgram()" data-i18n="btnRun">Run Route</button>
+              <button class="sim-btn clear" onclick="resetLab()" data-i18n="btnReset">Reset</button>
             </div>
-            <div class="program-tape" id="program-tape"></div>
-            <p id="lab-status" style="margin-top: 10px; font-weight: 700; font-size: 0.9rem; color: var(--pine);"></p>
+            <div class="seq-bar" id="program-tape"></div>
+            <p class="sim-status" id="lab-status"></p>
           </div>
+
           <div>
-            <div class="floor-4x4" id="floor-grid" aria-label="Interactive 4x4 floor grid"></div>
+            <div class="floor-grid" id="floor-grid" aria-label="4x4 floor grid preview"></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 04. Open Science Archive -->
-    <section class="band" id="archive">
+    <!-- Open Science Resources -->
+    <section class="section section-white" id="open-science">
       <div class="wrap">
-        <div class="sec-head">
-          <div>
-            <div class="sec-num">04 / OPEN SCIENCE ARCHIVE</div>
-            <h2 data-i18n="repoTitle">Full Data, Protocol &amp; Curriculum on GitHub</h2>
-          </div>
+        <div class="section-head">
+          <h2 data-i18n="repoTitle">Open Science: Data, Protocols &amp; Curriculum</h2>
           <p data-i18n="repoSub">
-            Everything in this project is openly shared for parents, teachers, and researchers to verify, adapt, and test.
+            Everything in this project is openly shared on GitHub for parents, educators, and researchers.
           </p>
         </div>
 
-        <div class="archive-list">
-          <a class="archive-row" href="https://github.com/biokineticum/enchancing-preschool-AI-education-by-physical-education/blob/main/SYNTHESIS_AND_RESEARCH_GAP_REPORT.md" target="_blank" rel="noopener">
-            <span class="arch-tag">SYNTHESIS</span>
-            <span class="arch-title" data-i18n="doc1Title">Full PRISMA 2020 Review</span>
-            <span class="arch-desc" data-i18n="doc1Desc">15,600+ word systematic review manuscript, effect sizes, and research gap analysis.</span>
-            <span class="arch-go">Read →</span>
+        <div class="res-grid">
+          <a class="res-card" href="https://github.com/biokineticum/enchancing-preschool-AI-education-by-physical-education/blob/main/SYNTHESIS_AND_RESEARCH_GAP_REPORT.md" target="_blank" rel="noopener">
+            <div>
+              <div class="res-type">PRISMA 2020</div>
+              <h4 data-i18n="doc1Title">Full Systematic Review</h4>
+              <p data-i18n="doc1Desc">15,600+ word synthesis manuscript, effect sizes, and research gap analysis.</p>
+            </div>
+            <span class="res-link" data-i18n="openLink">Open on GitHub →</span>
           </a>
-          <a class="archive-row" href="https://github.com/biokineticum/enchancing-preschool-AI-education-by-physical-education/blob/main/INTERVENTION_CURRICULUM_AND_LESSON_PLANS.md" target="_blank" rel="noopener">
-            <span class="arch-tag">CURRICULUM</span>
-            <span class="arch-title" data-i18n="doc2Title">EMBODY-AI (24 Lesson Plans)</span>
-            <span class="arch-desc" data-i18n="doc2Desc">Complete 12-week, 100% screen-free preschool physical education lesson manual.</span>
-            <span class="arch-go">Read →</span>
+
+          <a class="res-card" href="https://github.com/biokineticum/enchancing-preschool-AI-education-by-physical-education/blob/main/INTERVENTION_CURRICULUM_AND_LESSON_PLANS.md" target="_blank" rel="noopener">
+            <div>
+              <div class="res-type">CURRICULUM</div>
+              <h4 data-i18n="doc2Title">EMBODY-AI (24 Lessons)</h4>
+              <p data-i18n="doc2Desc">Complete 12-week, 100% screen-free preschool physical education manual.</p>
+            </div>
+            <span class="res-link" data-i18n="openLink">Open on GitHub →</span>
           </a>
-          <a class="archive-row" href="https://github.com/biokineticum/enchancing-preschool-AI-education-by-physical-education/blob/main/RCT_STUDY_PROTOCOL_SPIRIT_CONSORT.md" target="_blank" rel="noopener">
-            <span class="arch-tag">TRIAL (EN)</span>
-            <span class="arch-title" data-i18n="doc3Title">International Cluster-RCT Protocol</span>
-            <span class="arch-desc" data-i18n="doc3Desc">5-arm Cluster-RCT protocol compliant with SPIRIT 2013 &amp; CONSORT 2010.</span>
-            <span class="arch-go">Read →</span>
+
+          <a class="res-card" href="https://github.com/biokineticum/enchancing-preschool-AI-education-by-physical-education/blob/main/RCT_STUDY_PROTOCOL_SPIRIT_CONSORT.md" target="_blank" rel="noopener">
+            <div>
+              <div class="res-type">TRIAL (EN)</div>
+              <h4 data-i18n="doc3Title">International RCT Protocol</h4>
+              <p data-i18n="doc3Desc">5-arm Cluster-RCT protocol compliant with SPIRIT 2013 &amp; CONSORT 2010.</p>
+            </div>
+            <span class="res-link" data-i18n="openLink">Open on GitHub →</span>
           </a>
-          <a class="archive-row" href="https://github.com/biokineticum/enchancing-preschool-AI-education-by-physical-education/blob/main/PROPOZYCJA_BADANIA_PL_EMBODY_AI.md" target="_blank" rel="noopener">
-            <span class="arch-tag">TRIAL (PL)</span>
-            <span class="arch-title" data-i18n="doc4Title">Polish Preschool Protocol (EMBODY-AI-PL)</span>
-            <span class="arch-desc" data-i18n="doc4Desc">Realistic 3-arm Cluster-RCT adapted for Polish public kindergartens.</span>
-            <span class="arch-go">Read →</span>
+
+          <a class="res-card" href="https://github.com/biokineticum/enchancing-preschool-AI-education-by-physical-education/blob/main/PROPOZYCJA_BADANIA_PL_EMBODY_AI.md" target="_blank" rel="noopener">
+            <div>
+              <div class="res-type">TRIAL (PL)</div>
+              <h4 data-i18n="doc4Title">Polish Study Protocol</h4>
+              <p data-i18n="doc4Desc">Realistic 3-arm Cluster-RCT adapted for Polish public kindergartens.</p>
+            </div>
+            <span class="res-link" data-i18n="openLink">Open on GitHub →</span>
           </a>
-          <a class="archive-row" href="https://github.com/biokineticum/enchancing-preschool-AI-education-by-physical-education/blob/main/PRISMA_FLOW_DIAGRAM.md" target="_blank" rel="noopener">
-            <span class="arch-tag">SCREENING</span>
-            <span class="arch-title" data-i18n="doc5Title">PRISMA Flow &amp; Rayyan Audit</span>
-            <span class="arch-desc" data-i18n="doc5Desc">Transparent screening audit of all 492 candidate studies (κ = 0.8341).</span>
-            <span class="arch-go">Read →</span>
+
+          <a class="res-card" href="https://github.com/biokineticum/enchancing-preschool-AI-education-by-physical-education/blob/main/PRISMA_FLOW_DIAGRAM.md" target="_blank" rel="noopener">
+            <div>
+              <div class="res-type">SCREENING</div>
+              <h4 data-i18n="doc5Title">PRISMA &amp; Rayyan Audit</h4>
+              <p data-i18n="doc5Desc">Dual-reviewer screening log of all 492 candidate studies (κ = 0.8341).</p>
+            </div>
+            <span class="res-link" data-i18n="openLink">Open on GitHub →</span>
           </a>
-          <a class="archive-row" href="https://github.com/biokineticum/enchancing-preschool-AI-education-by-physical-education/blob/main/STUDY_CHARACTERISTICS_MATRIX.md" target="_blank" rel="noopener">
-            <span class="arch-tag">DATASET</span>
-            <span class="arch-title" data-i18n="doc6Title">35-Study Evidence Matrix</span>
-            <span class="arch-desc" data-i18n="doc6Desc">Structured 30-variable dataset covering all 2,071 preschool participants.</span>
-            <span class="arch-go">Read →</span>
+
+          <a class="res-card" href="https://github.com/biokineticum/enchancing-preschool-AI-education-by-physical-education/blob/main/STUDY_CHARACTERISTICS_MATRIX.md" target="_blank" rel="noopener">
+            <div>
+              <div class="res-type">DATASET</div>
+              <h4 data-i18n="doc6Title">35-Study Evidence Matrix</h4>
+              <p data-i18n="doc6Desc">Structured 30-variable dataset covering 2,071 preschool participants.</p>
+            </div>
+            <span class="res-link" data-i18n="openLink">Open on GitHub →</span>
           </a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="colophon">
+  <footer class="footer">
     <div class="wrap">
-      <p data-i18n="footerText">Open-Science Initiative • biokineticum/enchancing-preschool-AI-education-by-physical-education • GitHub Pages</p>
+      <p data-i18n="footerText">Open-Science Initiative • biokineticum/enchancing-preschool-AI-education-by-physical-education</p>
     </div>
   </footer>
 
