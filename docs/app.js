@@ -1,18 +1,19 @@
 const TRANSLATIONS = {
   en: {
     pageTitle: "EMBODY-AI | Movement Before Screens for Preschool AI Readiness",
-    badgeScreenFree: "100% Screen-Free",
-    navScience: "Why Movement?",
-    navEvidence: "Research Findings",
-    navGames: "Games at Home",
-    navRepo: "Open Science",
-    heroPill: "PRISMA 2020 Systematic Review • Parents Guide",
-    heroTitle: "Preparing Preschoolers for an AI World — Through Movement, Not Screens",
+    badgeScreenFree: "0 min screen",
+    navScience: "Brain & Body",
+    navEvidence: "The Evidence",
+    navGames: "Home Playbook",
+    navRepo: "Open Archive",
+    heroPill: "PRISMA 2020 Systematic Review • Parents Field Guide",
+    heroTitleHtml: "Before the screen comes the <em>living-room floor</em>.",
     heroLead:
-      "Many early coding programs sit 3-to-6-year-olds in front of tablets. Our systematic review of 35 empirical studies (2,071 children) shows that real, full-body physical play builds stronger algorithmic thinking, focus, and self-control—with zero screen time.",
-    heroCtaGames: "Explore 5 Home Games",
-    heroCtaRepo: "Read Open Research",
-    statsTitle: "Evidence at a Glance",
+      "Early coding apps ask 3-to-6-year-olds to sit still and tap glass. Our systematic review of 35 empirical studies (2,071 children across 17 countries) reveals a better path: whole-body physical play builds stronger algorithmic thinking, focus, and self-regulation—with zero screen time.",
+    heroCtaGames: "Play 5 Screen-Free Games",
+    heroCtaRepo: "Inspect Full Research",
+    figLeft: "FIG. 01 — BODY SYNTONICITY",
+    figRight: "TAPE + MOVEMENT = CODE",
     statStudies: "Empirical studies included (17 countries)",
     statKids: "Preschool children (ages 3–6)",
     statKappa: "Dual-reviewer agreement (492 screened)",
@@ -20,133 +21,168 @@ const TRANSLATIONS = {
     scienceTitle: "Why Real Movement Beats Tablets for Ages 3–6",
     scienceSub:
       "Global pediatric guidelines (WHO, AAP) urge limiting sedentary screens for young children. Developmental neuroscience explains why physical education is actually the ideal gateway to future AI literacy.",
-    mech1Title: '1. Your Child Is the "Human Robot"',
+    mech1Kicker: "Mechanism A • Papert (1980)",
+    mech1Title: 'Your Child Is the "Human Robot"',
     mech1Text:
-      'Following Seymour Papert\'s Body Syntonicity principle, preschoolers grasp "step forward," "turn 90°," and "fix a mistake" when their own body executes the steps on the floor—long before abstract 2D screen arrows make sense.',
-    mech2Title: "2. Freeing Young Working Memory",
+      'Preschoolers grasp "step forward," "turn 90°," and "fix a mistake" when their own body executes the steps on the floor—long before abstract 2D screen arrows make sense.',
+    mech2Kicker: "Mechanism B • Wilson (2002) & Cowan (2001)",
+    mech2Title: "Freeing Young Working Memory",
     mech2Text:
-      "Young children can hold only about 2±1 items in working memory at once. Painter's tape grids, hoops, and paper arrow cards act as external memory, eliminating the clutter of tablet menus.",
-    mech3Title: "3. Brain–Movement Coupling",
+      "Young children hold only ~2±1 items in working memory at once. Tape grids, hoops, and paper cards act as external memory, eliminating tablet menu clutter.",
+    mech3Kicker: "Mechanism C • Diamond (2000, 2012)",
+    mech3Title: "Prefrontal–Cerebellar Coupling",
     mech3Text:
-      "Balancing, jumping, and stopping on a cue co-activate the cerebellum and prefrontal cortex—the exact brain network responsible for focus, impulse control, and flexible problem-solving.",
+      "Balancing, jumping, and stopping on a cue co-activate the cerebellum and prefrontal cortex—the exact brain network responsible for focus and impulse control.",
+    mechNotes: [
+      "Body Syntonicity: The child projects their own body onto the algorithm. Stepping onto the wrong tile feels like a physical mismatch—instant, joyful debugging.",
+      "Cognitive Offloading: Instead of holding 4 steps inside a tiny working memory buffer, the taped floor squares hold the program state externally.",
+      "Neurodevelopmental Coupling: Non-automated agility and stop-go games co-activate the neocerebellum and dorsolateral prefrontal cortex."
+    ],
+    svgLoopLabels: [
+      "PROPRIOCEPTIVE FEEDBACK LOOP",
+      "SPATIAL MEMORY OFFLOADING",
+      "PREFRONTAL–CEREBELLAR AXIS"
+    ],
     evidenceTitle: "What Our PRISMA 2020 Review Found",
     evidenceSub:
       "Across 4 databases (PubMed, Europe PMC, OpenAlex, arXiv/bioRxiv), embodied physical interventions consistently outperformed sedentary screen-based instruction across core readiness skills.",
-    eff1Name: "Inhibitory Control (Self-Regulation & Focus)",
-    eff1Desc:
-      'Strongest gains from "IF–THEN" rule games, stop-and-go circuits, and movement inhibition challenges.',
-    eff2Name: "Algorithmic Sequencing & Planning",
-    eff2Desc:
-      "Walking and physically planning routes on life-size floor grids outperforms tablet-only coding apps.",
-    eff3Name: "Spatial Problem Solving & Working Memory",
-    eff3Desc:
-      "Full-body rotation and obstacle navigation strengthen mental spatial maps needed for STEM and AI.",
-    gapTitle: "The Crucial Research Gap We Identified",
+    plotTitle: "Effect Size Advantage (Cohen's d): Movement vs. Sedentary Controls",
+    plotSub:
+      "Horizontal ranges show observed standardized mean differences across the 35 included studies (d = 0.50 moderate, d ≥ 0.80 large).",
+    plotRow1: "Inhibitory Control",
+    plotRow2: "Sequencing & Planning",
+    plotRow3: "Spatial & Memory",
+    gapTitle: "The Crucial Research Gap",
     gapText:
-      "While physical movement clearly boosts computational thinking and executive control, almost no existing studies directly connect gym or playroom movement to core AI concepts—such as how sensors perceive the world, how features are classified, or how feedback shapes decisions. That is why we designed the open-source EMBODY-AI curriculum and RCT study protocols.",
+      "While physical movement clearly boosts computational thinking and executive control, almost no existing studies directly connect gym or playroom movement to core AI concepts—such as how sensors perceive the world, how features are classified, or how feedback shapes decisions. That is why we designed the open-source EMBODY-AI curriculum and RCT protocols.",
+    gapBadge: "BRIDGE: KINESIOLOGY × EARLY AI LITERACY",
     gamesTitle: "5 Screen-Free Games You Can Play at Home Today",
     gamesSub:
-      "Adapted directly from the EMBODY-AI curriculum. All you need is masking tape, a few cushions or hoops, and 15 minutes of active play.",
-    fAll: "All Games (5)",
+      "Adapted directly from the EMBODY-AI curriculum. All you need is painter's tape, a few cushions or hoops, and 15 minutes of active play.",
+    fAll: "All (5)",
     fYoung: "Ages 3–4",
     fOlder: "Ages 5–6",
     fAI: "AI Concepts",
-    plannerPill: "Parent Quick-Setup Guide (No Screen for Child)",
-    plannerTitle: "How to Tape a 4×4 Living-Room Grid in 60 Seconds",
+    plannerPill: "Parent Quick-Setup Preview (0 Screens for Child)",
+    plannerTitle: "Test a 4×4 Living-Room Tape Route",
     plannerDesc:
-      "Use painter's tape on the floor to mark 16 squares (each big enough for two feet). Place a pillow as an obstacle and a favorite toy as the goal. Click the sample routes below to see how your child's body acts out a program!",
-    routeBtn1: "Sample Route: 3–4 yrs",
-    routeBtn2: "Sample Route: 5–6 yrs (Turn)",
-    routeCap1: "Simple 3-step sequence: Forward → Forward → Forward (reach the teddy bear!).",
-    routeCap2: "Route with a 90° turn around the pillow: Forward → Forward → Turn Right → Forward → Forward.",
-    repoTitle: "Open Science: Full Data, Protocol & Curriculum",
+      'Build a quick route below to preview how your child acts as the "Human Robot" on a painter\'s-tape floor grid, avoiding the pillow obstacle to reach the teddy bear!',
+    btnFwd: "+ Step Forward",
+    btnRight: "↻ Turn 90° R",
+    btnLeft: "↺ Turn 90° L",
+    btnRun: "▶ Run Steps",
+    btnReset: "Reset",
+    tapeEmpty: "Tap buttons above to build a 3–6 step route...",
+    statusReady: "Facing North (↑) on Start. Try reaching the Teddy Bear!",
+    statusGoal: "Goal reached! Your Human Robot solved the route!",
+    statusCrash: "Oops—bumped the pillow! That's a bug—swap a step and try again.",
+    statusMiss: "Almost there! Add or adjust steps to reach the Teddy Bear.",
+    repoTitle: "Full Data, Protocol & Curriculum on GitHub",
     repoSub:
-      "Everything in this project is openly shared on GitHub for parents, teachers, and researchers to verify, adapt, and test.",
-    doc1Title: "Full PRISMA 2020 Synthesis",
+      "Everything in this project is openly shared for parents, teachers, and researchers to verify, adapt, and test.",
+    doc1Title: "Full PRISMA 2020 Review",
     doc1Desc: "15,600+ word systematic review manuscript, effect sizes, and research gap analysis.",
-    doc2Title: "EMBODY-AI Curriculum (24 Lessons)",
+    doc2Title: "EMBODY-AI (24 Lesson Plans)",
     doc2Desc: "Complete 12-week, 100% screen-free preschool physical education lesson manual.",
-    doc3Title: "International RCT Protocol (EN)",
+    doc3Title: "International Cluster-RCT Protocol",
     doc3Desc: "5-arm Cluster-RCT protocol compliant with SPIRIT 2013 & CONSORT 2010.",
-    doc4Title: "Polish Preschool Study Protocol (PL)",
+    doc4Title: "Polish Preschool Protocol (EMBODY-AI-PL)",
     doc4Desc: "Realistic 3-arm Cluster-RCT adapted for Polish public kindergartens.",
-    doc5Title: "PRISMA Flow & Rayyan Screening",
+    doc5Title: "PRISMA Flow & Rayyan Audit",
     doc5Desc: "Transparent screening audit of all 492 candidate studies (κ = 0.8341).",
     doc6Title: "35-Study Evidence Matrix",
     doc6Desc: "Structured 30-variable dataset covering all 2,071 preschool participants.",
     footerText:
-      "Open-Science Initiative • biokineticum/enchancing-preschool-AI-education-by-physical-education • Built for GitHub Pages"
+      "Open-Science Initiative • biokineticum/enchancing-preschool-AI-education-by-physical-education • GitHub Pages"
   },
   pl: {
     pageTitle: "EMBODY-AI | Ruch zamiast ekranów w przygotowaniu przedszkolaka do AI",
-    badgeScreenFree: "100% Bez ekranów",
-    navScience: "Dlaczego ruch?",
-    navEvidence: "Wyniki badań",
-    navGames: "Zabawy w domu",
-    navRepo: "Otwarta nauka",
-    heroPill: "Przegląd systematyczny PRISMA 2020 • Poradnik dla rodziców",
-    heroTitle: "Jak przygotować przedszkolaka na świat AI — przez ruch, a nie przed ekranem",
+    badgeScreenFree: "0 min ekranu",
+    navScience: "Mózg i Ruch",
+    navEvidence: "Wyniki Badań",
+    navGames: "Zabawy w Domu",
+    navRepo: "Otwarte Dane",
+    heroPill: "Przegląd systematyczny PRISMA 2020 • Poradnik dla Rodziców",
+    heroTitleHtml: "Zanim pojawi się ekran, jest <em>podłoga w salonie</em>.",
     heroLead:
-      "Wiele programów wczesnego kodowania sadza 3–6-latki przed tabletami. Nasz przegląd systematyczny 35 badań empirycznych (2 071 dzieci) pokazuje, że prawdziwa aktywność ruchowa całego ciała skuteczniej rozwija myślenie algorytmiczne, koncentrację i samokontrolę — bez minuty czasu ekranowego.",
-    heroCtaGames: "Zobacz 5 zabaw domowych",
-    heroCtaRepo: "Przeczytaj badania (Open Science)",
-    statsTitle: "Dowody naukowe w pigułce",
+      "Większość aplikacji do nauki kodowania sadza 3–6-latki przed tabletem. Nasz przegląd systematyczny 35 badań empirycznych (2 071 dzieci z 17 krajów) pokazuje lepszą drogę: ruch całego ciała silniej rozwija myślenie algorytmiczne, koncentrację i samokontrolę — bez minuty czasu ekranowego.",
+    heroCtaGames: "5 zabaw bez ekranów",
+    heroCtaRepo: "Zobacz pełne badania",
+    figLeft: "RYS. 01 — BODY SYNTONICITY",
+    figRight: "TAŚMA + RUCH = KOD",
     statStudies: "Włączonych badań empirycznych (17 krajów)",
     statKids: "Dzieci w wieku przedszkolnym (3–6 lat)",
     statKappa: "Zgodność 2 niezależnych sędziów (492 prace)",
     statScreens: "Wymaganego czasu przed ekranem",
     scienceTitle: "Dlaczego prawdziwy ruch wygrywa z tabletem w wieku 3–6 lat",
     scienceSub:
-      "Wytyczne pediatryczne (WHO, AAP) zalecają ograniczanie ekranów u małych dzieci. Neurobiologia rozwoju wyjaśnia, dlaczego to właśnie zajęcia ruchowe i WF są naturalną bramą do późniejszych kompetencji AI.",
-    mech1Title: '1. Dziecko jako „Człowiek-Robot”',
+      "Wytyczne pediatryczne (WHO, AAP) zalecają ograniczanie ekranów u małych dzieci. Neurobiologia rozwoju wyjaśnia, dlaczego to właśnie zajęcia ruchowe i WF są naturalną bramą do kompetencji AI.",
+    mech1Kicker: "Mechanizm A • Papert (1980)",
+    mech1Title: 'Dziecko jako „Człowiek-Robot”',
     mech1Text:
-      "Zgodnie z zasadą Body Syntonicity Seymoura Paperta, przedszkolak rozumie „krok w przód”, „obrót o 90°” i „poprawienie błędu” wtedy, gdy wykonuje je własnym ciałem na podłodze — zanim jeszcze zrozumie abstrakcyjne strzałki na ekranie.",
-    mech2Title: "2. Odciążenie młodej pamięci roboczej",
+      "Przedszkolak rozumie „krok w przód”, „obrót o 90°” i „poprawę błędu” wtedy, gdy wykonuje je własnym ciałem na podłodze — zanim jeszcze zrozumie abstrakcyjne strzałki 2D na ekranie.",
+    mech2Kicker: "Mechanizm B • Wilson (2002) i Cowan (2001)",
+    mech2Title: "Odciążenie młodej pamięci roboczej",
     mech2Text:
-      "Małe dziecko mieści w pamięci roboczej tylko ok. 2±1 elementy naraz. Siatka z taśmy malarskiej na podłodze, obręcze i papierowe karty działają jak zewnętrzna pamięć, bez zbędnych rozpraszaczy interfejsu.",
-    mech3Title: "3. Sprzężenie mózg–ruch",
+      "Małe dziecko mieści w pamięci roboczej tylko ok. 2±1 elementy naraz. Siatka z taśmy, obręcze i papierowe karty działają jak zewnętrzna pamięć, bez zbędnych rozpraszaczy interfejsu.",
+    mech3Kicker: "Mechanizm C • Diamond (2000, 2012)",
+    mech3Title: "Sprzężenie przedczołowo-móżdżkowe",
     mech3Text:
-      "Równowaga, skoki i zatrzymanie na sygnał aktywują wspólną sieć móżdżku i kory przedczołowej — ten sam układ, który odpowiada za skupienie, hamowanie impulsów i elastyczne rozwiązywanie problemów.",
+      "Równowaga, skoki i zatrzymanie na sygnał aktywują wspólną sieć móżdżku i kory przedczołowej — ten sam układ, który odpowiada za skupienie i hamowanie impulsów.",
+    mechNotes: [
+      "Body Syntonicity: Dziecko rzutuje własne ciało na algorytm. Wejście na złe pole odczuwane jest ciałem — to natychmiastowe, bezstresowe debugowanie.",
+      "Odciążenie poznawcze: Zamiast trzymać 4 kroki w małej pamięci roboczej dziecka, wyklejone pola na podłodze przechowują stan programu na zewnątrz.",
+      "Sprzężenie mózg–ruch: Nieautomatyczna zwinność i gry typu stop-start współaktywują móżdżek oraz grzbietowo-boczną korę przedczołową."
+    ],
+    svgLoopLabels: [
+      "PĘTLA PROPRIOCEPTYWNA",
+      "ODCIĄŻENIE PAMIĘCI PRZESTRZENNEJ",
+      "OŚ PRZEDCZOŁOWO-MÓŻDŻKOWA"
+    ],
     evidenceTitle: "Co wykazał nasz przegląd PRISMA 2020",
     evidenceSub:
       "W 4 bazach naukowych (PubMed, Europe PMC, OpenAlex, arXiv/bioRxiv) interwencje ruchowe regularnie przewyższały naukę siedzącą przed ekranem.",
-    eff1Name: "Kontrola hamowania (samoregulacja i uwaga)",
-    eff1Desc:
-      "Najsilniejszy efekt w zabawach z regułami „JEŚLI–TO”, torach przeszkód i zadaniach typu stop-start.",
-    eff2Name: "Sekwencjonowanie algorytmiczne i planowanie",
-    eff2Desc:
-      "Fizyczne przechodzenie i planowanie tras na podłodze daje lepsze wyniki niż aplikacje na tablet.",
-    eff3Name: "Rozwiązywanie problemów przestrzennych i pamięć",
-    eff3Desc:
-      "Obracanie własnego ciała i omijanie przeszkód buduje mapy mentalne kluczowe w STEM i AI.",
-    gapTitle: "Kluczowa luka badawcza, którą odkryliśmy",
+    plotTitle: "Przewaga ruchu nad kontrolą siedzącą (wielkość efektu d Cohena)",
+    plotSub:
+      "Zakresy pokazują standaryzowane różnice średnich w 35 badaniach (d = 0,50 efekt umiarkowany, d ≥ 0,80 efekt duży).",
+    plotRow1: "Kontrola hamowania",
+    plotRow2: "Sekwencje i planowanie",
+    plotRow3: "Przestrzeń i pamięć",
+    gapTitle: "Kluczowa luka badawcza",
     gapText:
       "Choć ruch wyraźnie wzmacnia myślenie komputacyjne i funkcje wykonawcze, niemal żadne dotychczasowe badania nie łączą wychowania fizycznego bezpośrednio z pojęciami AI — takimi jak działanie sensorów, klasyfikacja cech czy uczenie przez informację zwrotną. Dlatego stworzyliśmy otwarty program EMBODY-AI oraz protokoły badań RCT.",
+    gapBadge: "MOST: KINEZJOLOGIA × WCZESNA EDUKACJA AI",
     gamesTitle: "5 bezekranowych zabaw, w które zagracie w domu już dziś",
     gamesSub:
       "Zaadaptowane bezpośrednio z programu EMBODY-AI. Potrzebujesz tylko taśmy malarskiej, kilku poduszek lub zabawek i 15 minut wspólnego ruchu.",
-    fAll: "Wszystkie zabawy (5)",
+    fAll: "Wszystkie (5)",
     fYoung: "Wiek 3–4 lata",
     fOlder: "Wiek 5–6 lat",
     fAI: "Koncepcje AI",
-    plannerPill: "Szybki instruktaż dla rodzica (0 ekranów dla dziecka)",
-    plannerTitle: "Jak wykleić siatkę 4×4 w salonie w 60 sekund",
+    plannerPill: "Podgląd dla rodzica (0 ekranów dla dziecka)",
+    plannerTitle: "Przetestuj trasę na siatce 4×4 z taśmy",
     plannerDesc:
-      "Wyklej taśmą malarską na podłodze 16 kwadratów (każdy na dwie stopy). Połóż poduszkę jako przeszkodę, a ulubionego misia jako cel. Kliknij przykładowe trasy, aby zobaczyć, jak ciało dziecka „uruchamia” program!",
-    routeBtn1: "Trasa przykładowa: 3–4 lata",
-    routeBtn2: "Trasa przykładowa: 5–6 lat (z obrotem)",
-    routeCap1: "Prosta sekwencja 3 kroków: Naprzód → Naprzód → Naprzód (dotrzyj do misia!).",
-    routeCap2: "Trasa z obrotem o 90° wokół poduszki: Naprzód → Naprzód → Obrót w prawo → Naprzód → Naprzód.",
-    repoTitle: "Otwarta Nauka: Pełne dane, protokoły i program zajęć",
+      "Ułóż poniżej krótką trasę, aby zobaczyć, jak dziecko jako „Człowiek-Robot” omija poduszkę na podłodze w salonie i dociera do misia!",
+    btnFwd: "+ Krok w przód",
+    btnRight: "↻ Obrót 90° P",
+    btnLeft: "↺ Obrót 90° L",
+    btnRun: "▶ Uruchom kroki",
+    btnReset: "Reset",
+    tapeEmpty: "Klikaj przyciski powyżej, by ułożyć trasę 3–6 kroków...",
+    statusReady: "Stoimy na Starcie przodem w górę (↑). Dotrzyj do Misia!",
+    statusGoal: "Cel osiągnięty! Twój Człowiek-Robot rozwiązał trasę!",
+    statusCrash: "Ups — wejście na poduszkę! To właśnie błąd (bug) — popraw krok.",
+    statusMiss: "Prawie! Dodaj lub zmień kroki, by dotrzeć do Misia.",
+    repoTitle: "Pełne dane, protokoły i scenariusze na GitHubie",
     repoSub:
-      "Cały dorobek projektu jest jawnie udostępniony na GitHubie dla rodziców, nauczycieli i badaczy.",
+      "Cały dorobek projektu jest jawnie udostępniony dla rodziców, nauczycieli i badaczy.",
     doc1Title: "Pełna synteza PRISMA 2020 (EN)",
     doc1Desc: "Kompletny artykuł przeglądowy (>15 600 słów), wielkości efektów i analiza luki badawczej.",
     doc2Title: "Program EMBODY-AI (24 lekcje, EN)",
     doc2Desc: "12-tygodniowy, w 100% bezekranowy podręcznik zajęć WF dla przedszkoli.",
     doc3Title: "Międzynarodowy protokół RCT (EN)",
     doc3Desc: "5-ramienne badanie klastrowe zgodne ze standardami SPIRIT 2013 i CONSORT 2010.",
-    doc4Title: "Polski protokół badania (PL)",
+    doc4Title: "Polski protokół badania (EMBODY-AI-PL)",
     doc4Desc: "Realistyczne 3-ramienne badanie RCT dopasowane do polskich przedszkoli publicznych.",
     doc5Title: "Diagram PRISMA i sędziowanie Rayyan",
     doc5Desc: "Przejrzysty zapis selekcji 492 prac przez 2 niezależnych sędziów (κ = 0,8341).",
@@ -162,146 +198,137 @@ const GAMES = [
     id: 1,
     tags: ["3-4", "5-6"],
     en: {
-      title: "1. Human Robot on the Tape Grid",
-      age: "Ages 3–6",
-      skill: "Sequencing & 90° Turning",
+      title: "Human Robot on the Tape Grid",
+      age: "Ages 3–6 • Sequencing",
       steps: [
-        "Tape a 4×4 grid on the living-room floor; place a toy at the finish.",
+        "Tape a 4×4 grid on the floor; place a toy at the finish.",
         "Parent is the Programmer; child stands on Start as the Human Robot.",
-        "Say or hold up paper arrows: 1 step = 1 command. Pivot the whole body 90° to turn!",
+        "1 step = 1 command. Pivot the whole body 90° to turn!",
         "Swap roles so your child programs your steps."
       ],
-      tip: "Why it works: Builds Body Syntonicity—children understand left/right turns through their own shoulders, not an abstract screen."
+      why: "Builds Body Syntonicity—children feel left/right turns through their own shoulders."
     },
     pl: {
-      title: "1. Człowiek-Robot na siatce z taśmy",
-      age: "Wiek 3–6 lat",
-      skill: "Sekwencje i obrót o 90°",
+      title: "Człowiek-Robot na siatce z taśmy",
+      age: "3–6 lat • Sekwencje",
       steps: [
-        "Wyklej taśmą malarską siatkę 4×4 na podłodze; na mecie połóż ulubioną zabawkę.",
+        "Wyklej taśmą malarską siatkę 4×4 na podłodze; na mecie połóż zabawkę.",
         "Rodzic jest Programistą, a dziecko staje na Starcie jako Człowiek-Robot.",
-        "Wydawaj komendy lub pokazuj papierowe strzałki: 1 skok = 1 krok. Obrót to skręt całego ciała o 90°!",
+        "1 krok = 1 komenda. Obrót to skręt całego ciała o 90°!",
         "Zamieńcie się rolami — niech dziecko zaprogramuje Twoje ruchy."
       ],
-      tip: "Dlaczego to działa: Rozwija Body Syntonicity — dziecko uczy się skrętów w przestrzeni własnym ciałem, a nie na płaskim ekranie."
+      why: "Rozwija Body Syntonicity — dziecko czuje skręty w przestrzeni własnym ciałem."
     }
   },
   {
     id: 2,
     tags: ["3-4", "5-6"],
     en: {
-      title: "2. Bug Hunt! (Spot the Mistake)",
-      age: "Ages 3–6",
-      skill: "Debugging & Error Detection",
+      title: "Bug Hunt! (Spot the Mistake)",
+      age: "Ages 3–6 • Debugging",
       steps: [
         "Lay out 4 paper arrow cards leading toward a cushion obstacle on purpose.",
-        "Child walks the exact cards step-by-step until they bump softly into the cushion.",
-        'Ask: "Oops! Which card sent you into the pillow? Can you swap it to fix the bug?"',
+        "Child walks the cards step-by-step until they softly reach the cushion.",
+        'Ask: "Which card sent you into the pillow? Swap it to fix the bug!"',
         "Child swaps the wrong card and re-runs the route."
       ],
-      tip: "Why it works: Turns coding errors into a joyful physical 'aha!' moment with zero frustration."
+      why: "Turns coding errors into a joyful physical 'aha!' moment with zero frustration."
     },
     pl: {
-      title: "2. Polowanie na Błędy (Debugging)",
-      age: "Wiek 3–6 lat",
-      skill: "Wykrywanie i naprawa błędów",
+      title: "Polowanie na Błędy (Debugging)",
+      age: "3–6 lat • Naprawa błędów",
       steps: [
-        "Ułóż na podłodze 4 karty ze strzałkami tak, by celowo prowadziły prosto na poduszkę-przeszkodę.",
-        "Dziecko idzie dokładnie według kart, aż bezpiecznie zatrzyma się przed poduszką.",
-        "Zapytaj: „Ojej! Która karta wysłała Cię na poduszkę? Zamień ją, żeby naprawić błąd!”",
-        "Dziecko wymienia błędną kartę i jeszcze raz przechodzi trasę."
+        "Ułóż 4 karty ze strzałkami tak, by celowo prowadziły na poduszkę-przeszkodę.",
+        "Dziecko idzie dokładnie według kart aż do poduszki.",
+        "Zapytaj: „Która karta wysłała Cię na poduszkę? Zamień ją, by naprawić błąd!”",
+        "Dziecko wymienia kartę i jeszcze raz przechodzi trasę."
       ],
-      tip: "Dlaczego to działa: Zamienia błąd w radosne fizyczne odkrycie bez frustracji i bez klikania na ekranie."
+      why: "Zamienia błąd w radosne fizyczne odkrycie bez frustracji i ekranu."
     }
   },
   {
     id: 3,
     tags: ["3-4", "5-6"],
     en: {
-      title: "3. Hoop-Hop Loops",
-      age: "Ages 3–6",
-      skill: "Loops & Pattern Rhythm",
+      title: "Hoop-Hop Loops",
+      age: "Ages 3–6 • Loops",
       steps: [
-        "Place 3 hoops (or floor cushions) in a row.",
-        'Create a repeating movement pattern: "Jump + Clap" inside each hoop.',
-        'Ask: "Instead of saying Jump-Clap three times, can we put a ×3 Loop card at the start?"',
+        "Place 3 hoops (or flat cushions) in a row.",
+        'Create a repeating pattern: "Jump + Clap" inside each hoop.',
+        'Ask: "Instead of saying Jump-Clap 3 times, let\'s use a ×3 Loop card!"',
         "Child executes the loop rhythmically, counting 1, 2, 3!"
       ],
-      tip: "Why it works: Rhythmic gross-motor repetition anchors the concept of computational loops in muscle memory."
+      why: "Rhythmic gross-motor repetition anchors computational loops in muscle memory."
     },
     pl: {
-      title: "3. Pętle w obręczach (Hoop-Hop Loops)",
-      age: "Wiek 3–6 lat",
-      skill: "Pętle i powtarzalność",
+      title: "Pętle w obręczach (Hoop-Hop)",
+      age: "3–6 lat • Pętle",
       steps: [
         "Rozłóż w rzędzie 3 obręcze (lub 3 płaskie poduszki).",
-        "Ustalcie powtarzalny wzór ruchu: np. „Skok obunóż + Klaśnięcie” w każdym kole.",
-        "Zapytaj: „Zamiast mówić Skok-Klaśnięcie trzy razy, czy możemy położyć na początku kartę Pętla ×3?”",
-        "Dziecko wykonuje sekwencję rytmicznie, głośno odliczając: 1, 2, 3!"
+        "Ustalcie powtarzalny wzór: „Skok obunóż + Klaśnięcie” w każdym kole.",
+        "Zapytaj: „Zamiast mówić to 3 razy, połóżmy na początku kartę Pętla ×3!”",
+        "Dziecko wykonuje sekwencję rytmicznie, licząc: 1, 2, 3!"
       ],
-      tip: "Dlaczego to działa: Rytmiczny ruch całego ciała utrwala ideę pętli programistycznej w pamięci mięśniowej."
+      why: "Rytmiczny ruch całego ciała utrwala ideę pętli w pamięci mięśniowej."
     }
   },
   {
     id: 4,
     tags: ["5-6", "ai"],
     en: {
-      title: "4. Opposite Freeze! (IF–THEN Rules)",
-      age: "Ages 5–6",
-      skill: "Conditional Logic & Self-Control",
+      title: "Opposite Freeze! (IF–THEN)",
+      age: "Ages 5–6 • Self-Control",
       steps: [
         "Child jogs or marches freely around the room.",
-        "Rule 1: IF parent claps ONCE → THEN freeze like a statue.",
-        "Rule 2 (AI twist): IF parent raises a RED scarf → THEN jump; IF BLUE → THEN crouch low.",
-        "Add an opposite rule to challenge impulse control!"
+        "IF parent claps ONCE → THEN freeze like a statue.",
+        "IF RED scarf → THEN jump; IF BLUE → THEN crouch low.",
+        "Flip the rules ('opposite day') to challenge impulse control!"
       ],
-      tip: "Why it works: Trains IF–THEN conditional branching and prefrontal inhibitory control (effect sizes up to d = 1.49)."
+      why: "Trains IF–THEN branching and prefrontal inhibitory control (d up to 1.49)."
     },
     pl: {
-      title: "4. Stop na Przekór! (Reguły JEŚLI–TO)",
-      age: "Wiek 5–6 lat",
-      skill: "Logika warunkowa i samokontrola",
+      title: "Stop na Przekór! (JEŚLI–TO)",
+      age: "5–6 lat • Samokontrola",
       steps: [
         "Dziecko swobodnie maszeruje lub truchta po pokoju.",
-        "Zasada 1: JEŚLI rodzic klaśnie RAZ → TO zamień się w posąg.",
-        "Zasada 2 (wariant AI): JEŚLI uniesiesz CZERWONĄ chustkę → TO podskocz; JEŚLI NIEBIESKĄ → TO kucnij.",
-        "Odwróć reguły („na przekór”), aby dodatkowo poćwiczyć hamowanie impulsów!"
+        "JEŚLI klaśniesz RAZ → TO zamień się w posąg.",
+        "JEŚLI CZERWONA chustka → TO podskocz; JEŚLI NIEBIESKA → TO kucnij.",
+        "Odwróć reguły („na przekór”), aby poćwiczyć hamowanie impulsów!"
       ],
-      tip: "Dlaczego to działa: Ćwiczy rozgałęzienia warunkowe JEŚLI–TO oraz korę przedczołową (wielkość efektu w badaniach do d = 1,49)."
+      why: "Ćwiczy logikę warunkową JEŚLI–TO i korę przedczołową (d nawet do 1,49)."
     }
   },
   {
     id: 5,
     tags: ["5-6", "ai"],
     en: {
-      title: "5. Toy Classifier & String Boundary",
-      age: "Ages 5–6",
-      skill: "AI Classification & Decision Boundaries",
+      title: "Toy Classifier & String Boundary",
+      age: "Ages 5–6 • AI Concepts",
       steps: [
-        "Lay a long piece of yarn/string across the floor to divide the room into two zones.",
-        'Child runs and sorts toys into Zone A ("Soft") vs. Zone B ("Hard") based on touch sensors.',
-        "Introduce a tricky new toy (e.g., a plush doll with hard plastic eyes) and adjust the string boundary together!",
-        'Explain: "Just like AI learns from new examples, we just updated our decision boundary!"'
+        "Lay a long string across the floor to divide the room into two zones.",
+        'Child runs and sorts toys into "Soft" vs. "Hard" using touch sensors.',
+        "Add a tricky toy (e.g., plush with hard eyes) and adjust the string boundary!",
+        'Explain: "Like AI learning from examples, we updated our decision boundary!"'
       ],
-      tip: "Why it works: Directly addresses the research gap by turning machine-learning classification into a physical relay game."
+      why: "Bridges the research gap by turning ML classification into a physical relay."
     },
     pl: {
-      title: "5. Klasyfikator Zabawek i Sznurkowa Granica",
-      age: "Wiek 5–6 lat",
-      skill: "Klasyfikacja AI i granica decyzyjna",
+      title: "Klasyfikator Zabawek i Sznurek",
+      age: "5–6 lat • Koncepcje AI",
       steps: [
         "Rozłóż na podłodze długi sznurek dzielący pokój na dwie strefy.",
-        "Dziecko biega i sortuje zabawki do Strefy A („Miękkie”) oraz Strefy B („Twarde”), używając własnych dłoni jako sensorów.",
-        "Dodaj podchwytliwy przykład (np. pluszaka z twardymi oczkami) i wspólnie przesuńcie sznurek!",
-        "Powiedz: „Tak samo jak AI uczy się na nowych przykładach, właśnie poprawiliśmy naszą granicę decyzyjną!”"
+        "Dziecko biega i sortuje zabawki na „Miękkie” i „Twarde” dotykiem.",
+        "Dodaj podchwytliwy przykład (pluszak z twardymi oczkami) i przesuńcie sznurek!",
+        "Powiedz: „Tak jak AI uczy się na przykładach, poprawiliśmy granicę decyzyjną!”"
       ],
-      tip: "Dlaczego to działa: Wypełnia lukę badawczą, przekładając klasyfikację cech i granice decyzyjne AI na zabawę ruchową."
+      why: "Wypełnia lukę badawczą, zamieniając klasyfikację AI w grę ruchową."
     }
   }
 ];
 
 let currentLang = "en";
 let currentFilter = "all";
+let currentMech = 0;
 
 function setLanguage(lang) {
   currentLang = lang;
@@ -312,21 +339,45 @@ function setLanguage(lang) {
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
-    if (TRANSLATIONS[lang][key]) {
-      el.textContent = TRANSLATIONS[lang][key];
-    }
+    const val = TRANSLATIONS[lang][key];
+    if (!val) return;
+    if (key.endsWith("Html")) el.innerHTML = val;
+    else el.textContent = val;
   });
 
+  selectMech(currentMech, document.querySelectorAll(".mech-tab")[currentMech]);
   renderGames();
-  showRoute(lastRoute);
+  renderProgram();
+  renderFloorGrid();
   try {
     localStorage.setItem("embody_ai_lang", lang);
   } catch (_) {}
 }
 
+function selectMech(idx, btn) {
+  currentMech = idx;
+  document.querySelectorAll(".mech-tab").forEach((t, i) => t.classList.toggle("active", i === idx));
+  document.getElementById("mech-note").textContent = TRANSLATIONS[currentLang].mechNotes[idx];
+  document.getElementById("svg-loop-label").textContent = TRANSLATIONS[currentLang].svgLoopLabels[idx];
+
+  const nodes = ["node-body", "node-space", "node-brain"];
+  nodes.forEach((id, i) => {
+    const rect = document.querySelector(`#${id} rect`);
+    if (i === idx) {
+      rect.setAttribute("fill", i === 0 ? "#FAE7E1" : i === 1 ? "#FBF1DA" : "#E2F0EC");
+      rect.setAttribute("stroke", i === 0 ? "#D14D28" : i === 1 ? "#DFA02A" : "#1D5B4E");
+      rect.setAttribute("stroke-width", "2.5");
+    } else {
+      rect.setAttribute("fill", "#F7F3EB");
+      rect.setAttribute("stroke", "#8E8475");
+      rect.setAttribute("stroke-width", "1.5");
+    }
+  });
+}
+
 function filterGames(filter, btnEl) {
   currentFilter = filter;
-  document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+  document.querySelectorAll(".filter-pill").forEach((b) => b.classList.remove("active"));
   if (btnEl) btnEl.classList.add("active");
   renderGames();
 }
@@ -337,59 +388,114 @@ function renderGames() {
 
   container.innerHTML = filtered
     .map((g) => {
-      const data = g[currentLang];
-      const stepsHtml = data.steps.map((s) => `<li>${s}</li>`).join("");
+      const d = g[currentLang];
+      const steps = d.steps.map((s) => `<li>${s}</li>`).join("");
       return `
-        <article class="game-card">
+        <article class="field-card">
           <div>
-            <div class="game-meta">
-              <span class="tag">${data.age}</span>
-              <span class="tag ai">${data.skill}</span>
+            <div class="fc-top">
+              <span class="fc-num">CARD 0${g.id}</span>
+              <span class="fc-age">${d.age}</span>
             </div>
-            <h3>${data.title}</h3>
-            <ul>${stepsHtml}</ul>
+            <h3>${d.title}</h3>
+            <ol class="fc-steps">${steps}</ol>
           </div>
-          <div class="game-tip">${data.tip}</div>
+          <div class="fc-why">${d.why}</div>
         </article>
       `;
     })
     .join("");
 }
 
-let lastRoute = 1;
-function showRoute(routeId) {
-  lastRoute = routeId;
-  const grid = document.getElementById("floor-grid");
-  const caption = document.getElementById("route-caption");
+/* Interactive 4x4 Living-Room Floor Sequencer */
+let program = ["FWD", "FWD", "RIGHT", "FWD"];
+let bot = { r: 3, c: 0, dir: 0, state: "ready" }; // dir: 0=N, 1=E, 2=S, 3=W
+const PILLOWS = ["1,0", "2,2"];
+const GOAL = { r: 1, c: 2 };
+const DIR_ICONS = ["⬆️", "➡️", "⬇️", "⬅️"];
 
-  // 4x4 indices: 0..15 (row 0 = top, row 3 = bottom)
-  // Start at bottom-left (12), Goal at top-right (3) or top-left (0)
-  const cells = Array.from({ length: 16 }, () => ({ cls: "", icon: "" }));
+function addCmd(cmd) {
+  if (program.length >= 8) return;
+  program.push(cmd);
+  bot = { r: 3, c: 0, dir: 0, state: "ready" };
+  renderProgram();
+  renderFloorGrid();
+}
 
-  if (routeId === 1) {
-    // Simple vertical path: 12 -> 8 -> 4 -> 0
-    cells[12] = { cls: "start", icon: "🦶" };
-    cells[8] = { cls: "path", icon: "⬆️" };
-    cells[4] = { cls: "path", icon: "⬆️" };
-    cells[0] = { cls: "goal", icon: "🧸" };
-    cells[5] = { cls: "obstacle", icon: "🛋️" };
-    caption.textContent = TRANSLATIONS[currentLang].routeCap1;
+function resetLab() {
+  program = [];
+  bot = { r: 3, c: 0, dir: 0, state: "ready" };
+  renderProgram();
+  renderFloorGrid();
+}
+
+function renderProgram() {
+  const tape = document.getElementById("program-tape");
+  if (!program.length) {
+    tape.innerHTML = `<span style="color:#68707A">${TRANSLATIONS[currentLang].tapeEmpty}</span>`;
   } else {
-    // Turn path: 12 -> 8 -> 4 -> 5 -> 6 -> 2 (avoiding obstacle at 0)
-    cells[12] = { cls: "start", icon: "🦶" };
-    cells[8] = { cls: "path", icon: "⬆️" };
-    cells[4] = { cls: "path", icon: "↱" };
-    cells[5] = { cls: "path", icon: "➡️" };
-    cells[6] = { cls: "path", icon: "⬆️" };
-    cells[2] = { cls: "goal", icon: "🧸" };
-    cells[0] = { cls: "obstacle", icon: "🛋️" };
-    cells[9] = { cls: "obstacle", icon: "🛋️" };
-    caption.textContent = TRANSLATIONS[currentLang].routeCap2;
+    const labels = { FWD: "↑", RIGHT: "↻90°", LEFT: "↺90°" };
+    tape.innerHTML = program.map((c) => `<span class="token">${labels[c]}</span>`).join("");
   }
+  const statusEl = document.getElementById("lab-status");
+  if (bot.state === "goal") statusEl.textContent = TRANSLATIONS[currentLang].statusGoal;
+  else if (bot.state === "crash") statusEl.textContent = TRANSLATIONS[currentLang].statusCrash;
+  else if (bot.state === "miss") statusEl.textContent = TRANSLATIONS[currentLang].statusMiss;
+  else statusEl.textContent = TRANSLATIONS[currentLang].statusReady;
+}
 
-  grid.innerHTML = cells
-    .map((c) => `<div class="cell ${c.cls}">${c.icon}</div>`)
-    .join("");
+function runProgram() {
+  bot = { r: 3, c: 0, dir: 0, state: "ready" };
+  for (const cmd of program) {
+    if (cmd === "RIGHT") bot.dir = (bot.dir + 1) % 4;
+    else if (cmd === "LEFT") bot.dir = (bot.dir + 3) % 4;
+    else if (cmd === "FWD") {
+      const nr = bot.r + (bot.dir === 0 ? -1 : bot.dir === 2 ? 1 : 0);
+      const nc = bot.c + (bot.dir === 1 ? 1 : bot.dir === 3 ? -1 : 0);
+      if (nr >= 0 && nr < 4 && nc >= 0 && nc < 4) {
+        bot.r = nr;
+        bot.c = nc;
+      }
+      if (PILLOWS.includes(`${bot.r},${bot.c}`)) {
+        bot.state = "crash";
+        break;
+      }
+    }
+  }
+  if (bot.state !== "crash") {
+    bot.state = bot.r === GOAL.r && bot.c === GOAL.c ? "goal" : "miss";
+  }
+  renderProgram();
+  renderFloorGrid();
+}
+
+function renderFloorGrid() {
+  const grid = document.getElementById("floor-grid");
+  let html = "";
+  for (let r = 0; r < 4; r++) {
+    for (let c = 0; c < 4; c++) {
+      const key = `${r},${c}`;
+      const isBot = bot.r === r && bot.c === c;
+      const isGoal = GOAL.r === r && GOAL.c === c;
+      const isPillow = PILLOWS.includes(key);
+      let cls = "tile";
+      let icon = "";
+      if (isPillow) {
+        cls += " pillow";
+        icon = "🛋️";
+      }
+      if (isGoal) {
+        cls += " goal";
+        icon = "🧸";
+      }
+      if (isBot) {
+        cls += bot.state === "crash" ? " crash" : " active-bot";
+        icon = bot.state === "crash" ? "💥" : DIR_ICONS[bot.dir];
+      }
+      html += `<div class="${cls}">${icon}</div>`;
+    }
+  }
+  grid.innerHTML = html;
 }
 
 (function init() {
